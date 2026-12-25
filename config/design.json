@@ -1,0 +1,1 @@
+{"site":"gaming","target_documents":1000,"license":"CC BY-SA 4.0","language":"en","embedding":"sentence-transformers/all-MiniLM-L6-v2","index":"Chroma","rrf_k":60,"context_chunks":4,"generator":"qwen2.5:3b"}
