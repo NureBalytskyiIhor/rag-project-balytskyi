@@ -33,3 +33,18 @@ ollama run qwen2.5:3b "Reply with OK"
 
 Каталог src/ призначено для модулів програми, config/ для параметрів, reports/ для звітів. Заплановані параметри можна переглянути у config/design.json.
 
+
+## ЛР2. Корпус Arqade
+
+Для цього етапу достатньо Python, requests і beautifulsoup4. Виконувати з кореня TRCSHI-Lab.
+
+~~~powershell
+python -m pip install requests beautifulsoup4
+python src/download.py
+python src/prepare.py
+python src/check.py
+~~~
+
+Перша команда зі скриптом кешує відповіді API у data/raw/. Наступні запуски використовують кеш. Повторне отримання даних без кешу може змінити склад вибірки. Для перевірки вже опублікованого корпусу достатньо python src/check.py без завантаження. Випадкова вибірка для перегляду зберігається в data/raw/sample.jsonl.
+
+[Картка даних та умови CC BY-SA 4.0](reports/lab-2/data-card.md). Авторство уривків визначається через doc_id у data/documents.jsonl.
