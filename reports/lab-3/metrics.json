@@ -1,0 +1,2307 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "corpus": "75c55f26211bd93d428d1e00a662ef8887ae0fedb1c1c389e447a0b56d326d48",
+  "queries": 22,
+  "chunks": 1862,
+  "results": [
+    {
+      "method": "Index ef=100",
+      "hits@5": 22,
+      "recall@5": 1.0,
+      "hits@10": 22,
+      "recall@10": 1.0,
+      "queries": [
+        {
+          "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+          "chunk_id": "gaming-352572-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-352572-001",
+            "gaming-411364-001",
+            "gaming-352708-002",
+            "gaming-364621-001",
+            "gaming-416224-001",
+            "gaming-411364-002",
+            "gaming-413325-002",
+            "gaming-416224-002",
+            "gaming-348583-001",
+            "gaming-386175-001"
+          ]
+        },
+        {
+          "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+          "chunk_id": "gaming-361290-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-361290-001",
+            "gaming-395343-002",
+            "gaming-398879-002",
+            "gaming-363111-001",
+            "gaming-398879-001",
+            "gaming-362731-001",
+            "gaming-376225-001",
+            "gaming-359369-001",
+            "gaming-375720-001",
+            "gaming-365780-001"
+          ]
+        },
+        {
+          "query": "Which food lets me eat without making any noise in Minecraft?",
+          "chunk_id": "gaming-354972-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-354972-001",
+            "gaming-375623-001",
+            "gaming-354883-005",
+            "gaming-376601-002",
+            "gaming-353386-002",
+            "gaming-383596-001",
+            "gaming-356942-001",
+            "gaming-353233-001",
+            "gaming-379277-001",
+            "gaming-353386-001"
+          ]
+        },
+        {
+          "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+          "chunk_id": "gaming-376894-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376894-001",
+            "gaming-372428-001",
+            "gaming-346460-002",
+            "gaming-408240-001",
+            "gaming-346460-001",
+            "gaming-395217-003",
+            "gaming-350674-001",
+            "gaming-353980-001",
+            "gaming-353980-002",
+            "gaming-404017-001"
+          ]
+        },
+        {
+          "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+          "chunk_id": "gaming-348583-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-348583-001",
+            "gaming-411364-001",
+            "gaming-352572-001",
+            "gaming-416224-002",
+            "gaming-411364-002",
+            "gaming-358499-001",
+            "gaming-416224-001",
+            "gaming-352708-002",
+            "gaming-392165-002",
+            "gaming-356877-001"
+          ]
+        },
+        {
+          "query": "What keyboard shortcut reports a body in Among Us?",
+          "chunk_id": "gaming-376489-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376489-001",
+            "gaming-377152-001",
+            "gaming-356877-001",
+            "gaming-387762-001",
+            "gaming-364249-001",
+            "gaming-361332-001",
+            "gaming-379432-001",
+            "gaming-357500-001",
+            "gaming-383128-005",
+            "gaming-409724-002"
+          ]
+        },
+        {
+          "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+          "chunk_id": "gaming-358315-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-358315-001",
+            "gaming-359369-001",
+            "gaming-359531-004",
+            "gaming-359531-001",
+            "gaming-359408-001",
+            "gaming-392165-001",
+            "gaming-384269-001",
+            "gaming-379407-003",
+            "gaming-390159-001",
+            "gaming-394882-002"
+          ]
+        },
+        {
+          "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+          "chunk_id": "gaming-344516-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-344516-001",
+            "gaming-385730-002",
+            "gaming-352850-001",
+            "gaming-402788-002",
+            "gaming-416335-001",
+            "gaming-412360-001",
+            "gaming-416335-002",
+            "gaming-352731-001",
+            "gaming-385730-001",
+            "gaming-394351-001"
+          ]
+        },
+        {
+          "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+          "chunk_id": "gaming-359219-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-359219-001",
+            "gaming-395182-002",
+            "gaming-355308-001",
+            "gaming-357757-001",
+            "gaming-354944-001",
+            "gaming-407498-002",
+            "gaming-407498-001",
+            "gaming-346308-001",
+            "gaming-360343-002",
+            "gaming-400282-001"
+          ]
+        },
+        {
+          "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+          "chunk_id": "gaming-378896-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-378896-001",
+            "gaming-379407-005",
+            "gaming-346837-001",
+            "gaming-402812-001",
+            "gaming-356877-001",
+            "gaming-355812-001",
+            "gaming-379407-006",
+            "gaming-387728-001",
+            "gaming-379407-002",
+            "gaming-402812-002"
+          ]
+        },
+        {
+          "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+          "chunk_id": "gaming-402740-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-402740-001",
+            "gaming-408412-002",
+            "gaming-402992-001",
+            "gaming-396513-001",
+            "gaming-383462-003",
+            "gaming-378135-002",
+            "gaming-388087-006",
+            "gaming-352572-001",
+            "gaming-402919-004",
+            "gaming-410374-002"
+          ]
+        },
+        {
+          "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+          "chunk_id": "gaming-385674-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-385674-001",
+            "gaming-387804-001",
+            "gaming-402563-002",
+            "gaming-402542-002",
+            "gaming-402563-003",
+            "gaming-402564-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-402542-001",
+            "gaming-353135-004"
+          ]
+        },
+        {
+          "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+          "chunk_id": "gaming-363924-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-363924-001",
+            "gaming-404315-001",
+            "gaming-412955-001",
+            "gaming-371654-001",
+            "gaming-392333-001",
+            "gaming-396877-001",
+            "gaming-360129-001",
+            "gaming-404292-002",
+            "gaming-404292-001",
+            "gaming-348072-001"
+          ]
+        },
+        {
+          "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+          "chunk_id": "gaming-389980-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-389980-001",
+            "gaming-387728-002",
+            "gaming-376805-002",
+            "gaming-356813-002",
+            "gaming-348736-001",
+            "gaming-365481-001",
+            "gaming-379288-001",
+            "gaming-405989-001",
+            "gaming-354733-001",
+            "gaming-405989-002"
+          ]
+        },
+        {
+          "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+          "chunk_id": "gaming-375623-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-354883-005",
+            "gaming-362343-003",
+            "gaming-362785-002",
+            "gaming-395300-003",
+            "gaming-379277-002",
+            "gaming-390159-002",
+            "gaming-362343-002",
+            "gaming-407983-004"
+          ]
+        },
+        {
+          "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+          "chunk_id": "gaming-403049-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-403049-001",
+            "gaming-402795-001",
+            "gaming-402758-001",
+            "gaming-379783-001",
+            "gaming-345751-003",
+            "gaming-361332-001",
+            "gaming-392165-003",
+            "gaming-345751-002",
+            "gaming-379783-002",
+            "gaming-357691-001"
+          ]
+        },
+        {
+          "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+          "chunk_id": "gaming-387374-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-387374-001",
+            "gaming-361834-001",
+            "gaming-353658-002",
+            "gaming-363643-001",
+            "gaming-352249-001",
+            "gaming-361576-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-411076-001",
+            "gaming-383072-001"
+          ]
+        },
+        {
+          "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+          "chunk_id": "gaming-367596-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-367596-001",
+            "gaming-409542-001",
+            "gaming-377264-001",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-365873-001",
+            "gaming-376256-001",
+            "gaming-361516-005",
+            "gaming-390159-001",
+            "gaming-362076-001"
+          ]
+        },
+        {
+          "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+          "chunk_id": "gaming-401608-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-401608-001",
+            "gaming-383128-002",
+            "gaming-383128-005",
+            "gaming-383128-001",
+            "gaming-383128-006",
+            "gaming-383128-004",
+            "gaming-384194-001",
+            "gaming-383128-003",
+            "gaming-401891-001",
+            "gaming-352712-001"
+          ]
+        },
+        {
+          "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+          "chunk_id": "gaming-409542-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-409542-001",
+            "gaming-358025-002",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-370967-001",
+            "gaming-376256-001",
+            "gaming-367596-001",
+            "gaming-377264-001",
+            "gaming-363628-001",
+            "gaming-377924-001"
+          ]
+        },
+        {
+          "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+          "chunk_id": "gaming-356751-002",
+          "rank_in_top10": 5,
+          "top10": [
+            "gaming-402822-001",
+            "gaming-376240-003",
+            "gaming-368773-003",
+            "gaming-359316-001",
+            "gaming-356751-002",
+            "gaming-365780-002",
+            "gaming-387551-002",
+            "gaming-387551-003",
+            "gaming-377006-001",
+            "gaming-396008-001"
+          ]
+        },
+        {
+          "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+          "chunk_id": "gaming-377152-002",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-377152-002",
+            "gaming-377152-001",
+            "gaming-363528-004",
+            "gaming-376960-001",
+            "gaming-404315-001",
+            "gaming-383128-005",
+            "gaming-383128-006",
+            "gaming-390402-002",
+            "gaming-409814-001",
+            "gaming-371842-009"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "Trial ef=10",
+      "hits@5": 22,
+      "recall@5": 1.0,
+      "hits@10": 22,
+      "recall@10": 1.0,
+      "queries": [
+        {
+          "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+          "chunk_id": "gaming-352572-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-352572-001",
+            "gaming-411364-001",
+            "gaming-352708-002",
+            "gaming-364621-001",
+            "gaming-416224-001",
+            "gaming-411364-002",
+            "gaming-413325-002",
+            "gaming-416224-002",
+            "gaming-348583-001",
+            "gaming-386175-001"
+          ]
+        },
+        {
+          "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+          "chunk_id": "gaming-361290-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-361290-001",
+            "gaming-395343-002",
+            "gaming-398879-002",
+            "gaming-363111-001",
+            "gaming-398879-001",
+            "gaming-362731-001",
+            "gaming-376225-001",
+            "gaming-359369-001",
+            "gaming-375720-001",
+            "gaming-365780-001"
+          ]
+        },
+        {
+          "query": "Which food lets me eat without making any noise in Minecraft?",
+          "chunk_id": "gaming-354972-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-354972-001",
+            "gaming-375623-001",
+            "gaming-354883-005",
+            "gaming-376601-002",
+            "gaming-353386-002",
+            "gaming-383596-001",
+            "gaming-356942-001",
+            "gaming-353233-001",
+            "gaming-379277-001",
+            "gaming-353386-001"
+          ]
+        },
+        {
+          "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+          "chunk_id": "gaming-376894-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376894-001",
+            "gaming-372428-001",
+            "gaming-346460-002",
+            "gaming-408240-001",
+            "gaming-346460-001",
+            "gaming-395217-003",
+            "gaming-350674-001",
+            "gaming-353980-001",
+            "gaming-353980-002",
+            "gaming-404017-001"
+          ]
+        },
+        {
+          "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+          "chunk_id": "gaming-348583-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-348583-001",
+            "gaming-411364-001",
+            "gaming-352572-001",
+            "gaming-416224-002",
+            "gaming-411364-002",
+            "gaming-358499-001",
+            "gaming-416224-001",
+            "gaming-352708-002",
+            "gaming-392165-002",
+            "gaming-356877-001"
+          ]
+        },
+        {
+          "query": "What keyboard shortcut reports a body in Among Us?",
+          "chunk_id": "gaming-376489-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376489-001",
+            "gaming-377152-001",
+            "gaming-356877-001",
+            "gaming-387762-001",
+            "gaming-364249-001",
+            "gaming-361332-001",
+            "gaming-379432-001",
+            "gaming-357500-001",
+            "gaming-383128-005",
+            "gaming-409724-002"
+          ]
+        },
+        {
+          "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+          "chunk_id": "gaming-358315-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-358315-001",
+            "gaming-359369-001",
+            "gaming-359531-004",
+            "gaming-359531-001",
+            "gaming-359408-001",
+            "gaming-392165-001",
+            "gaming-384269-001",
+            "gaming-379407-003",
+            "gaming-390159-001",
+            "gaming-394882-002"
+          ]
+        },
+        {
+          "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+          "chunk_id": "gaming-344516-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-344516-001",
+            "gaming-385730-002",
+            "gaming-352850-001",
+            "gaming-402788-002",
+            "gaming-416335-001",
+            "gaming-412360-001",
+            "gaming-416335-002",
+            "gaming-352731-001",
+            "gaming-385730-001",
+            "gaming-394351-001"
+          ]
+        },
+        {
+          "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+          "chunk_id": "gaming-359219-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-359219-001",
+            "gaming-395182-002",
+            "gaming-355308-001",
+            "gaming-357757-001",
+            "gaming-354944-001",
+            "gaming-407498-002",
+            "gaming-407498-001",
+            "gaming-346308-001",
+            "gaming-360343-002",
+            "gaming-400282-001"
+          ]
+        },
+        {
+          "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+          "chunk_id": "gaming-378896-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-378896-001",
+            "gaming-379407-005",
+            "gaming-346837-001",
+            "gaming-402812-001",
+            "gaming-356877-001",
+            "gaming-355812-001",
+            "gaming-379407-006",
+            "gaming-387728-001",
+            "gaming-379407-002",
+            "gaming-402812-002"
+          ]
+        },
+        {
+          "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+          "chunk_id": "gaming-402740-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-402740-001",
+            "gaming-408412-002",
+            "gaming-402992-001",
+            "gaming-396513-001",
+            "gaming-383462-003",
+            "gaming-378135-002",
+            "gaming-388087-006",
+            "gaming-352572-001",
+            "gaming-402919-004",
+            "gaming-410374-002"
+          ]
+        },
+        {
+          "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+          "chunk_id": "gaming-385674-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-385674-001",
+            "gaming-387804-001",
+            "gaming-402563-002",
+            "gaming-402542-002",
+            "gaming-402563-003",
+            "gaming-402564-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-402542-001",
+            "gaming-353135-004"
+          ]
+        },
+        {
+          "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+          "chunk_id": "gaming-363924-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-363924-001",
+            "gaming-404315-001",
+            "gaming-412955-001",
+            "gaming-371654-001",
+            "gaming-392333-001",
+            "gaming-396877-001",
+            "gaming-360129-001",
+            "gaming-404292-002",
+            "gaming-404292-001",
+            "gaming-348072-001"
+          ]
+        },
+        {
+          "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+          "chunk_id": "gaming-389980-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-389980-001",
+            "gaming-387728-002",
+            "gaming-376805-002",
+            "gaming-356813-002",
+            "gaming-348736-001",
+            "gaming-365481-001",
+            "gaming-379288-001",
+            "gaming-405989-001",
+            "gaming-354733-001",
+            "gaming-405989-002"
+          ]
+        },
+        {
+          "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+          "chunk_id": "gaming-375623-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-354883-005",
+            "gaming-362343-003",
+            "gaming-362785-002",
+            "gaming-395300-003",
+            "gaming-379277-002",
+            "gaming-390159-002",
+            "gaming-362343-002",
+            "gaming-407983-004"
+          ]
+        },
+        {
+          "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+          "chunk_id": "gaming-403049-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-403049-001",
+            "gaming-402795-001",
+            "gaming-402758-001",
+            "gaming-379783-001",
+            "gaming-345751-003",
+            "gaming-361332-001",
+            "gaming-392165-003",
+            "gaming-345751-002",
+            "gaming-379783-002",
+            "gaming-357691-001"
+          ]
+        },
+        {
+          "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+          "chunk_id": "gaming-387374-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-387374-001",
+            "gaming-361834-001",
+            "gaming-353658-002",
+            "gaming-363643-001",
+            "gaming-352249-001",
+            "gaming-361576-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-411076-001",
+            "gaming-383072-001"
+          ]
+        },
+        {
+          "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+          "chunk_id": "gaming-367596-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-367596-001",
+            "gaming-409542-001",
+            "gaming-377264-001",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-365873-001",
+            "gaming-376256-001",
+            "gaming-361516-005",
+            "gaming-390159-001",
+            "gaming-362076-001"
+          ]
+        },
+        {
+          "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+          "chunk_id": "gaming-401608-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-401608-001",
+            "gaming-383128-002",
+            "gaming-383128-005",
+            "gaming-383128-001",
+            "gaming-383128-006",
+            "gaming-383128-004",
+            "gaming-384194-001",
+            "gaming-383128-003",
+            "gaming-401891-001",
+            "gaming-352712-001"
+          ]
+        },
+        {
+          "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+          "chunk_id": "gaming-409542-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-409542-001",
+            "gaming-358025-002",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-370967-001",
+            "gaming-376256-001",
+            "gaming-367596-001",
+            "gaming-377264-001",
+            "gaming-363628-001",
+            "gaming-377924-001"
+          ]
+        },
+        {
+          "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+          "chunk_id": "gaming-356751-002",
+          "rank_in_top10": 5,
+          "top10": [
+            "gaming-402822-001",
+            "gaming-376240-003",
+            "gaming-368773-003",
+            "gaming-359316-001",
+            "gaming-356751-002",
+            "gaming-365780-002",
+            "gaming-387551-002",
+            "gaming-387551-003",
+            "gaming-377006-001",
+            "gaming-396008-001"
+          ]
+        },
+        {
+          "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+          "chunk_id": "gaming-377152-002",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-377152-002",
+            "gaming-377152-001",
+            "gaming-363528-004",
+            "gaming-376960-001",
+            "gaming-404315-001",
+            "gaming-383128-005",
+            "gaming-383128-006",
+            "gaming-390402-002",
+            "gaming-409814-001",
+            "gaming-371842-009"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "Trial ef=30",
+      "hits@5": 22,
+      "recall@5": 1.0,
+      "hits@10": 22,
+      "recall@10": 1.0,
+      "queries": [
+        {
+          "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+          "chunk_id": "gaming-352572-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-352572-001",
+            "gaming-411364-001",
+            "gaming-352708-002",
+            "gaming-364621-001",
+            "gaming-416224-001",
+            "gaming-411364-002",
+            "gaming-413325-002",
+            "gaming-416224-002",
+            "gaming-348583-001",
+            "gaming-386175-001"
+          ]
+        },
+        {
+          "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+          "chunk_id": "gaming-361290-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-361290-001",
+            "gaming-395343-002",
+            "gaming-398879-002",
+            "gaming-363111-001",
+            "gaming-398879-001",
+            "gaming-362731-001",
+            "gaming-376225-001",
+            "gaming-359369-001",
+            "gaming-375720-001",
+            "gaming-365780-001"
+          ]
+        },
+        {
+          "query": "Which food lets me eat without making any noise in Minecraft?",
+          "chunk_id": "gaming-354972-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-354972-001",
+            "gaming-375623-001",
+            "gaming-354883-005",
+            "gaming-376601-002",
+            "gaming-353386-002",
+            "gaming-383596-001",
+            "gaming-356942-001",
+            "gaming-353233-001",
+            "gaming-379277-001",
+            "gaming-353386-001"
+          ]
+        },
+        {
+          "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+          "chunk_id": "gaming-376894-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376894-001",
+            "gaming-372428-001",
+            "gaming-346460-002",
+            "gaming-408240-001",
+            "gaming-346460-001",
+            "gaming-395217-003",
+            "gaming-350674-001",
+            "gaming-353980-001",
+            "gaming-353980-002",
+            "gaming-404017-001"
+          ]
+        },
+        {
+          "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+          "chunk_id": "gaming-348583-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-348583-001",
+            "gaming-411364-001",
+            "gaming-352572-001",
+            "gaming-416224-002",
+            "gaming-411364-002",
+            "gaming-358499-001",
+            "gaming-416224-001",
+            "gaming-352708-002",
+            "gaming-392165-002",
+            "gaming-356877-001"
+          ]
+        },
+        {
+          "query": "What keyboard shortcut reports a body in Among Us?",
+          "chunk_id": "gaming-376489-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376489-001",
+            "gaming-377152-001",
+            "gaming-356877-001",
+            "gaming-387762-001",
+            "gaming-364249-001",
+            "gaming-361332-001",
+            "gaming-379432-001",
+            "gaming-357500-001",
+            "gaming-383128-005",
+            "gaming-409724-002"
+          ]
+        },
+        {
+          "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+          "chunk_id": "gaming-358315-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-358315-001",
+            "gaming-359369-001",
+            "gaming-359531-004",
+            "gaming-359531-001",
+            "gaming-359408-001",
+            "gaming-392165-001",
+            "gaming-384269-001",
+            "gaming-379407-003",
+            "gaming-390159-001",
+            "gaming-394882-002"
+          ]
+        },
+        {
+          "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+          "chunk_id": "gaming-344516-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-344516-001",
+            "gaming-385730-002",
+            "gaming-352850-001",
+            "gaming-402788-002",
+            "gaming-416335-001",
+            "gaming-412360-001",
+            "gaming-416335-002",
+            "gaming-352731-001",
+            "gaming-385730-001",
+            "gaming-394351-001"
+          ]
+        },
+        {
+          "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+          "chunk_id": "gaming-359219-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-359219-001",
+            "gaming-395182-002",
+            "gaming-355308-001",
+            "gaming-357757-001",
+            "gaming-354944-001",
+            "gaming-407498-002",
+            "gaming-407498-001",
+            "gaming-346308-001",
+            "gaming-360343-002",
+            "gaming-400282-001"
+          ]
+        },
+        {
+          "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+          "chunk_id": "gaming-378896-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-378896-001",
+            "gaming-379407-005",
+            "gaming-346837-001",
+            "gaming-402812-001",
+            "gaming-356877-001",
+            "gaming-355812-001",
+            "gaming-379407-006",
+            "gaming-387728-001",
+            "gaming-379407-002",
+            "gaming-402812-002"
+          ]
+        },
+        {
+          "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+          "chunk_id": "gaming-402740-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-402740-001",
+            "gaming-408412-002",
+            "gaming-402992-001",
+            "gaming-396513-001",
+            "gaming-383462-003",
+            "gaming-378135-002",
+            "gaming-388087-006",
+            "gaming-352572-001",
+            "gaming-402919-004",
+            "gaming-410374-002"
+          ]
+        },
+        {
+          "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+          "chunk_id": "gaming-385674-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-385674-001",
+            "gaming-387804-001",
+            "gaming-402563-002",
+            "gaming-402542-002",
+            "gaming-402563-003",
+            "gaming-402564-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-402542-001",
+            "gaming-353135-004"
+          ]
+        },
+        {
+          "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+          "chunk_id": "gaming-363924-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-363924-001",
+            "gaming-404315-001",
+            "gaming-412955-001",
+            "gaming-371654-001",
+            "gaming-392333-001",
+            "gaming-396877-001",
+            "gaming-360129-001",
+            "gaming-404292-002",
+            "gaming-404292-001",
+            "gaming-348072-001"
+          ]
+        },
+        {
+          "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+          "chunk_id": "gaming-389980-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-389980-001",
+            "gaming-387728-002",
+            "gaming-376805-002",
+            "gaming-356813-002",
+            "gaming-348736-001",
+            "gaming-365481-001",
+            "gaming-379288-001",
+            "gaming-405989-001",
+            "gaming-354733-001",
+            "gaming-405989-002"
+          ]
+        },
+        {
+          "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+          "chunk_id": "gaming-375623-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-354883-005",
+            "gaming-362343-003",
+            "gaming-362785-002",
+            "gaming-395300-003",
+            "gaming-379277-002",
+            "gaming-390159-002",
+            "gaming-362343-002",
+            "gaming-407983-004"
+          ]
+        },
+        {
+          "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+          "chunk_id": "gaming-403049-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-403049-001",
+            "gaming-402795-001",
+            "gaming-402758-001",
+            "gaming-379783-001",
+            "gaming-345751-003",
+            "gaming-361332-001",
+            "gaming-392165-003",
+            "gaming-345751-002",
+            "gaming-379783-002",
+            "gaming-357691-001"
+          ]
+        },
+        {
+          "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+          "chunk_id": "gaming-387374-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-387374-001",
+            "gaming-361834-001",
+            "gaming-353658-002",
+            "gaming-363643-001",
+            "gaming-352249-001",
+            "gaming-361576-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-411076-001",
+            "gaming-383072-001"
+          ]
+        },
+        {
+          "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+          "chunk_id": "gaming-367596-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-367596-001",
+            "gaming-409542-001",
+            "gaming-377264-001",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-365873-001",
+            "gaming-376256-001",
+            "gaming-361516-005",
+            "gaming-390159-001",
+            "gaming-362076-001"
+          ]
+        },
+        {
+          "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+          "chunk_id": "gaming-401608-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-401608-001",
+            "gaming-383128-002",
+            "gaming-383128-005",
+            "gaming-383128-001",
+            "gaming-383128-006",
+            "gaming-383128-004",
+            "gaming-384194-001",
+            "gaming-383128-003",
+            "gaming-401891-001",
+            "gaming-352712-001"
+          ]
+        },
+        {
+          "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+          "chunk_id": "gaming-409542-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-409542-001",
+            "gaming-358025-002",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-370967-001",
+            "gaming-376256-001",
+            "gaming-367596-001",
+            "gaming-377264-001",
+            "gaming-363628-001",
+            "gaming-377924-001"
+          ]
+        },
+        {
+          "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+          "chunk_id": "gaming-356751-002",
+          "rank_in_top10": 5,
+          "top10": [
+            "gaming-402822-001",
+            "gaming-376240-003",
+            "gaming-368773-003",
+            "gaming-359316-001",
+            "gaming-356751-002",
+            "gaming-365780-002",
+            "gaming-387551-002",
+            "gaming-387551-003",
+            "gaming-377006-001",
+            "gaming-396008-001"
+          ]
+        },
+        {
+          "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+          "chunk_id": "gaming-377152-002",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-377152-002",
+            "gaming-377152-001",
+            "gaming-363528-004",
+            "gaming-376960-001",
+            "gaming-404315-001",
+            "gaming-383128-005",
+            "gaming-383128-006",
+            "gaming-390402-002",
+            "gaming-409814-001",
+            "gaming-371842-009"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "Trial ef=100",
+      "hits@5": 22,
+      "recall@5": 1.0,
+      "hits@10": 22,
+      "recall@10": 1.0,
+      "queries": [
+        {
+          "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+          "chunk_id": "gaming-352572-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-352572-001",
+            "gaming-411364-001",
+            "gaming-352708-002",
+            "gaming-364621-001",
+            "gaming-416224-001",
+            "gaming-411364-002",
+            "gaming-413325-002",
+            "gaming-416224-002",
+            "gaming-348583-001",
+            "gaming-386175-001"
+          ]
+        },
+        {
+          "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+          "chunk_id": "gaming-361290-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-361290-001",
+            "gaming-395343-002",
+            "gaming-398879-002",
+            "gaming-363111-001",
+            "gaming-398879-001",
+            "gaming-362731-001",
+            "gaming-376225-001",
+            "gaming-359369-001",
+            "gaming-375720-001",
+            "gaming-365780-001"
+          ]
+        },
+        {
+          "query": "Which food lets me eat without making any noise in Minecraft?",
+          "chunk_id": "gaming-354972-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-354972-001",
+            "gaming-375623-001",
+            "gaming-354883-005",
+            "gaming-376601-002",
+            "gaming-353386-002",
+            "gaming-383596-001",
+            "gaming-356942-001",
+            "gaming-353233-001",
+            "gaming-379277-001",
+            "gaming-353386-001"
+          ]
+        },
+        {
+          "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+          "chunk_id": "gaming-376894-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376894-001",
+            "gaming-372428-001",
+            "gaming-346460-002",
+            "gaming-408240-001",
+            "gaming-346460-001",
+            "gaming-395217-003",
+            "gaming-350674-001",
+            "gaming-353980-001",
+            "gaming-353980-002",
+            "gaming-404017-001"
+          ]
+        },
+        {
+          "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+          "chunk_id": "gaming-348583-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-348583-001",
+            "gaming-411364-001",
+            "gaming-352572-001",
+            "gaming-416224-002",
+            "gaming-411364-002",
+            "gaming-358499-001",
+            "gaming-416224-001",
+            "gaming-352708-002",
+            "gaming-392165-002",
+            "gaming-356877-001"
+          ]
+        },
+        {
+          "query": "What keyboard shortcut reports a body in Among Us?",
+          "chunk_id": "gaming-376489-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376489-001",
+            "gaming-377152-001",
+            "gaming-356877-001",
+            "gaming-387762-001",
+            "gaming-364249-001",
+            "gaming-361332-001",
+            "gaming-379432-001",
+            "gaming-357500-001",
+            "gaming-383128-005",
+            "gaming-409724-002"
+          ]
+        },
+        {
+          "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+          "chunk_id": "gaming-358315-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-358315-001",
+            "gaming-359369-001",
+            "gaming-359531-004",
+            "gaming-359531-001",
+            "gaming-359408-001",
+            "gaming-392165-001",
+            "gaming-384269-001",
+            "gaming-379407-003",
+            "gaming-390159-001",
+            "gaming-394882-002"
+          ]
+        },
+        {
+          "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+          "chunk_id": "gaming-344516-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-344516-001",
+            "gaming-385730-002",
+            "gaming-352850-001",
+            "gaming-402788-002",
+            "gaming-416335-001",
+            "gaming-412360-001",
+            "gaming-416335-002",
+            "gaming-352731-001",
+            "gaming-385730-001",
+            "gaming-394351-001"
+          ]
+        },
+        {
+          "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+          "chunk_id": "gaming-359219-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-359219-001",
+            "gaming-395182-002",
+            "gaming-355308-001",
+            "gaming-357757-001",
+            "gaming-354944-001",
+            "gaming-407498-002",
+            "gaming-407498-001",
+            "gaming-346308-001",
+            "gaming-360343-002",
+            "gaming-400282-001"
+          ]
+        },
+        {
+          "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+          "chunk_id": "gaming-378896-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-378896-001",
+            "gaming-379407-005",
+            "gaming-346837-001",
+            "gaming-402812-001",
+            "gaming-356877-001",
+            "gaming-355812-001",
+            "gaming-379407-006",
+            "gaming-387728-001",
+            "gaming-379407-002",
+            "gaming-402812-002"
+          ]
+        },
+        {
+          "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+          "chunk_id": "gaming-402740-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-402740-001",
+            "gaming-408412-002",
+            "gaming-402992-001",
+            "gaming-396513-001",
+            "gaming-383462-003",
+            "gaming-378135-002",
+            "gaming-388087-006",
+            "gaming-352572-001",
+            "gaming-402919-004",
+            "gaming-410374-002"
+          ]
+        },
+        {
+          "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+          "chunk_id": "gaming-385674-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-385674-001",
+            "gaming-387804-001",
+            "gaming-402563-002",
+            "gaming-402542-002",
+            "gaming-402563-003",
+            "gaming-402564-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-402542-001",
+            "gaming-353135-004"
+          ]
+        },
+        {
+          "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+          "chunk_id": "gaming-363924-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-363924-001",
+            "gaming-404315-001",
+            "gaming-412955-001",
+            "gaming-371654-001",
+            "gaming-392333-001",
+            "gaming-396877-001",
+            "gaming-360129-001",
+            "gaming-404292-002",
+            "gaming-404292-001",
+            "gaming-348072-001"
+          ]
+        },
+        {
+          "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+          "chunk_id": "gaming-389980-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-389980-001",
+            "gaming-387728-002",
+            "gaming-376805-002",
+            "gaming-356813-002",
+            "gaming-348736-001",
+            "gaming-365481-001",
+            "gaming-379288-001",
+            "gaming-405989-001",
+            "gaming-354733-001",
+            "gaming-405989-002"
+          ]
+        },
+        {
+          "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+          "chunk_id": "gaming-375623-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-354883-005",
+            "gaming-362343-003",
+            "gaming-362785-002",
+            "gaming-395300-003",
+            "gaming-379277-002",
+            "gaming-390159-002",
+            "gaming-362343-002",
+            "gaming-407983-004"
+          ]
+        },
+        {
+          "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+          "chunk_id": "gaming-403049-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-403049-001",
+            "gaming-402795-001",
+            "gaming-402758-001",
+            "gaming-379783-001",
+            "gaming-345751-003",
+            "gaming-361332-001",
+            "gaming-392165-003",
+            "gaming-345751-002",
+            "gaming-379783-002",
+            "gaming-357691-001"
+          ]
+        },
+        {
+          "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+          "chunk_id": "gaming-387374-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-387374-001",
+            "gaming-361834-001",
+            "gaming-353658-002",
+            "gaming-363643-001",
+            "gaming-352249-001",
+            "gaming-361576-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-411076-001",
+            "gaming-383072-001"
+          ]
+        },
+        {
+          "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+          "chunk_id": "gaming-367596-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-367596-001",
+            "gaming-409542-001",
+            "gaming-377264-001",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-365873-001",
+            "gaming-376256-001",
+            "gaming-361516-005",
+            "gaming-390159-001",
+            "gaming-362076-001"
+          ]
+        },
+        {
+          "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+          "chunk_id": "gaming-401608-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-401608-001",
+            "gaming-383128-002",
+            "gaming-383128-005",
+            "gaming-383128-001",
+            "gaming-383128-006",
+            "gaming-383128-004",
+            "gaming-384194-001",
+            "gaming-383128-003",
+            "gaming-401891-001",
+            "gaming-352712-001"
+          ]
+        },
+        {
+          "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+          "chunk_id": "gaming-409542-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-409542-001",
+            "gaming-358025-002",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-370967-001",
+            "gaming-376256-001",
+            "gaming-367596-001",
+            "gaming-377264-001",
+            "gaming-363628-001",
+            "gaming-377924-001"
+          ]
+        },
+        {
+          "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+          "chunk_id": "gaming-356751-002",
+          "rank_in_top10": 5,
+          "top10": [
+            "gaming-402822-001",
+            "gaming-376240-003",
+            "gaming-368773-003",
+            "gaming-359316-001",
+            "gaming-356751-002",
+            "gaming-365780-002",
+            "gaming-387551-002",
+            "gaming-387551-003",
+            "gaming-377006-001",
+            "gaming-396008-001"
+          ]
+        },
+        {
+          "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+          "chunk_id": "gaming-377152-002",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-377152-002",
+            "gaming-377152-001",
+            "gaming-363528-004",
+            "gaming-376960-001",
+            "gaming-404315-001",
+            "gaming-383128-005",
+            "gaming-383128-006",
+            "gaming-390402-002",
+            "gaming-409814-001",
+            "gaming-371842-009"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "Trial ef=200",
+      "hits@5": 22,
+      "recall@5": 1.0,
+      "hits@10": 22,
+      "recall@10": 1.0,
+      "queries": [
+        {
+          "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+          "chunk_id": "gaming-352572-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-352572-001",
+            "gaming-411364-001",
+            "gaming-352708-002",
+            "gaming-364621-001",
+            "gaming-416224-001",
+            "gaming-411364-002",
+            "gaming-413325-002",
+            "gaming-416224-002",
+            "gaming-348583-001",
+            "gaming-386175-001"
+          ]
+        },
+        {
+          "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+          "chunk_id": "gaming-361290-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-361290-001",
+            "gaming-395343-002",
+            "gaming-398879-002",
+            "gaming-363111-001",
+            "gaming-398879-001",
+            "gaming-362731-001",
+            "gaming-376225-001",
+            "gaming-359369-001",
+            "gaming-375720-001",
+            "gaming-365780-001"
+          ]
+        },
+        {
+          "query": "Which food lets me eat without making any noise in Minecraft?",
+          "chunk_id": "gaming-354972-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-354972-001",
+            "gaming-375623-001",
+            "gaming-354883-005",
+            "gaming-376601-002",
+            "gaming-353386-002",
+            "gaming-383596-001",
+            "gaming-356942-001",
+            "gaming-353233-001",
+            "gaming-379277-001",
+            "gaming-353386-001"
+          ]
+        },
+        {
+          "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+          "chunk_id": "gaming-376894-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376894-001",
+            "gaming-372428-001",
+            "gaming-346460-002",
+            "gaming-408240-001",
+            "gaming-346460-001",
+            "gaming-395217-003",
+            "gaming-350674-001",
+            "gaming-353980-001",
+            "gaming-353980-002",
+            "gaming-404017-001"
+          ]
+        },
+        {
+          "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+          "chunk_id": "gaming-348583-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-348583-001",
+            "gaming-411364-001",
+            "gaming-352572-001",
+            "gaming-416224-002",
+            "gaming-411364-002",
+            "gaming-358499-001",
+            "gaming-416224-001",
+            "gaming-352708-002",
+            "gaming-392165-002",
+            "gaming-356877-001"
+          ]
+        },
+        {
+          "query": "What keyboard shortcut reports a body in Among Us?",
+          "chunk_id": "gaming-376489-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376489-001",
+            "gaming-377152-001",
+            "gaming-356877-001",
+            "gaming-387762-001",
+            "gaming-364249-001",
+            "gaming-361332-001",
+            "gaming-379432-001",
+            "gaming-357500-001",
+            "gaming-383128-005",
+            "gaming-409724-002"
+          ]
+        },
+        {
+          "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+          "chunk_id": "gaming-358315-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-358315-001",
+            "gaming-359369-001",
+            "gaming-359531-004",
+            "gaming-359531-001",
+            "gaming-359408-001",
+            "gaming-392165-001",
+            "gaming-384269-001",
+            "gaming-379407-003",
+            "gaming-390159-001",
+            "gaming-394882-002"
+          ]
+        },
+        {
+          "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+          "chunk_id": "gaming-344516-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-344516-001",
+            "gaming-385730-002",
+            "gaming-352850-001",
+            "gaming-402788-002",
+            "gaming-416335-001",
+            "gaming-412360-001",
+            "gaming-416335-002",
+            "gaming-352731-001",
+            "gaming-385730-001",
+            "gaming-394351-001"
+          ]
+        },
+        {
+          "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+          "chunk_id": "gaming-359219-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-359219-001",
+            "gaming-395182-002",
+            "gaming-355308-001",
+            "gaming-357757-001",
+            "gaming-354944-001",
+            "gaming-407498-002",
+            "gaming-407498-001",
+            "gaming-346308-001",
+            "gaming-360343-002",
+            "gaming-400282-001"
+          ]
+        },
+        {
+          "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+          "chunk_id": "gaming-378896-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-378896-001",
+            "gaming-379407-005",
+            "gaming-346837-001",
+            "gaming-402812-001",
+            "gaming-356877-001",
+            "gaming-355812-001",
+            "gaming-379407-006",
+            "gaming-387728-001",
+            "gaming-379407-002",
+            "gaming-402812-002"
+          ]
+        },
+        {
+          "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+          "chunk_id": "gaming-402740-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-402740-001",
+            "gaming-408412-002",
+            "gaming-402992-001",
+            "gaming-396513-001",
+            "gaming-383462-003",
+            "gaming-378135-002",
+            "gaming-388087-006",
+            "gaming-352572-001",
+            "gaming-402919-004",
+            "gaming-410374-002"
+          ]
+        },
+        {
+          "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+          "chunk_id": "gaming-385674-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-385674-001",
+            "gaming-387804-001",
+            "gaming-402563-002",
+            "gaming-402542-002",
+            "gaming-402563-003",
+            "gaming-402564-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-402542-001",
+            "gaming-353135-004"
+          ]
+        },
+        {
+          "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+          "chunk_id": "gaming-363924-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-363924-001",
+            "gaming-404315-001",
+            "gaming-412955-001",
+            "gaming-371654-001",
+            "gaming-392333-001",
+            "gaming-396877-001",
+            "gaming-360129-001",
+            "gaming-404292-002",
+            "gaming-404292-001",
+            "gaming-348072-001"
+          ]
+        },
+        {
+          "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+          "chunk_id": "gaming-389980-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-389980-001",
+            "gaming-387728-002",
+            "gaming-376805-002",
+            "gaming-356813-002",
+            "gaming-348736-001",
+            "gaming-365481-001",
+            "gaming-379288-001",
+            "gaming-405989-001",
+            "gaming-354733-001",
+            "gaming-405989-002"
+          ]
+        },
+        {
+          "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+          "chunk_id": "gaming-375623-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-354883-005",
+            "gaming-362343-003",
+            "gaming-362785-002",
+            "gaming-395300-003",
+            "gaming-379277-002",
+            "gaming-390159-002",
+            "gaming-362343-002",
+            "gaming-407983-004"
+          ]
+        },
+        {
+          "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+          "chunk_id": "gaming-403049-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-403049-001",
+            "gaming-402795-001",
+            "gaming-402758-001",
+            "gaming-379783-001",
+            "gaming-345751-003",
+            "gaming-361332-001",
+            "gaming-392165-003",
+            "gaming-345751-002",
+            "gaming-379783-002",
+            "gaming-357691-001"
+          ]
+        },
+        {
+          "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+          "chunk_id": "gaming-387374-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-387374-001",
+            "gaming-361834-001",
+            "gaming-353658-002",
+            "gaming-363643-001",
+            "gaming-352249-001",
+            "gaming-361576-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-411076-001",
+            "gaming-383072-001"
+          ]
+        },
+        {
+          "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+          "chunk_id": "gaming-367596-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-367596-001",
+            "gaming-409542-001",
+            "gaming-377264-001",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-365873-001",
+            "gaming-376256-001",
+            "gaming-361516-005",
+            "gaming-390159-001",
+            "gaming-362076-001"
+          ]
+        },
+        {
+          "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+          "chunk_id": "gaming-401608-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-401608-001",
+            "gaming-383128-002",
+            "gaming-383128-005",
+            "gaming-383128-001",
+            "gaming-383128-006",
+            "gaming-383128-004",
+            "gaming-384194-001",
+            "gaming-383128-003",
+            "gaming-401891-001",
+            "gaming-352712-001"
+          ]
+        },
+        {
+          "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+          "chunk_id": "gaming-409542-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-409542-001",
+            "gaming-358025-002",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-370967-001",
+            "gaming-376256-001",
+            "gaming-367596-001",
+            "gaming-377264-001",
+            "gaming-363628-001",
+            "gaming-377924-001"
+          ]
+        },
+        {
+          "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+          "chunk_id": "gaming-356751-002",
+          "rank_in_top10": 5,
+          "top10": [
+            "gaming-402822-001",
+            "gaming-376240-003",
+            "gaming-368773-003",
+            "gaming-359316-001",
+            "gaming-356751-002",
+            "gaming-365780-002",
+            "gaming-387551-002",
+            "gaming-387551-003",
+            "gaming-377006-001",
+            "gaming-396008-001"
+          ]
+        },
+        {
+          "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+          "chunk_id": "gaming-377152-002",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-377152-002",
+            "gaming-377152-001",
+            "gaming-363528-004",
+            "gaming-376960-001",
+            "gaming-404315-001",
+            "gaming-383128-005",
+            "gaming-383128-006",
+            "gaming-390402-002",
+            "gaming-409814-001",
+            "gaming-371842-009"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "Exact cosine",
+      "hits@5": 22,
+      "recall@5": 1.0,
+      "hits@10": 22,
+      "recall@10": 1.0,
+      "queries": [
+        {
+          "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+          "chunk_id": "gaming-352572-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-352572-001",
+            "gaming-411364-001",
+            "gaming-352708-002",
+            "gaming-364621-001",
+            "gaming-416224-001",
+            "gaming-411364-002",
+            "gaming-413325-002",
+            "gaming-416224-002",
+            "gaming-348583-001",
+            "gaming-386175-001"
+          ]
+        },
+        {
+          "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+          "chunk_id": "gaming-361290-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-361290-001",
+            "gaming-395343-002",
+            "gaming-398879-002",
+            "gaming-363111-001",
+            "gaming-398879-001",
+            "gaming-362731-001",
+            "gaming-376225-001",
+            "gaming-359369-001",
+            "gaming-375720-001",
+            "gaming-365780-001"
+          ]
+        },
+        {
+          "query": "Which food lets me eat without making any noise in Minecraft?",
+          "chunk_id": "gaming-354972-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-354972-001",
+            "gaming-375623-001",
+            "gaming-354883-005",
+            "gaming-376601-002",
+            "gaming-353386-002",
+            "gaming-383596-001",
+            "gaming-356942-001",
+            "gaming-353233-001",
+            "gaming-379277-001",
+            "gaming-353386-001"
+          ]
+        },
+        {
+          "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+          "chunk_id": "gaming-376894-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376894-001",
+            "gaming-372428-001",
+            "gaming-346460-002",
+            "gaming-408240-001",
+            "gaming-346460-001",
+            "gaming-395217-003",
+            "gaming-350674-001",
+            "gaming-353980-001",
+            "gaming-353980-002",
+            "gaming-404017-001"
+          ]
+        },
+        {
+          "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+          "chunk_id": "gaming-348583-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-348583-001",
+            "gaming-411364-001",
+            "gaming-352572-001",
+            "gaming-416224-002",
+            "gaming-411364-002",
+            "gaming-358499-001",
+            "gaming-416224-001",
+            "gaming-352708-002",
+            "gaming-392165-002",
+            "gaming-356877-001"
+          ]
+        },
+        {
+          "query": "What keyboard shortcut reports a body in Among Us?",
+          "chunk_id": "gaming-376489-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-376489-001",
+            "gaming-377152-001",
+            "gaming-356877-001",
+            "gaming-387762-001",
+            "gaming-364249-001",
+            "gaming-361332-001",
+            "gaming-379432-001",
+            "gaming-357500-001",
+            "gaming-383128-005",
+            "gaming-409724-002"
+          ]
+        },
+        {
+          "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+          "chunk_id": "gaming-358315-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-358315-001",
+            "gaming-359369-001",
+            "gaming-359531-004",
+            "gaming-359531-001",
+            "gaming-359408-001",
+            "gaming-392165-001",
+            "gaming-384269-001",
+            "gaming-379407-003",
+            "gaming-390159-001",
+            "gaming-394882-002"
+          ]
+        },
+        {
+          "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+          "chunk_id": "gaming-344516-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-344516-001",
+            "gaming-385730-002",
+            "gaming-352850-001",
+            "gaming-402788-002",
+            "gaming-416335-001",
+            "gaming-412360-001",
+            "gaming-416335-002",
+            "gaming-352731-001",
+            "gaming-385730-001",
+            "gaming-394351-001"
+          ]
+        },
+        {
+          "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+          "chunk_id": "gaming-359219-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-359219-001",
+            "gaming-395182-002",
+            "gaming-355308-001",
+            "gaming-357757-001",
+            "gaming-354944-001",
+            "gaming-407498-002",
+            "gaming-407498-001",
+            "gaming-346308-001",
+            "gaming-360343-002",
+            "gaming-400282-001"
+          ]
+        },
+        {
+          "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+          "chunk_id": "gaming-378896-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-378896-001",
+            "gaming-379407-005",
+            "gaming-346837-001",
+            "gaming-402812-001",
+            "gaming-356877-001",
+            "gaming-355812-001",
+            "gaming-379407-006",
+            "gaming-387728-001",
+            "gaming-379407-002",
+            "gaming-402812-002"
+          ]
+        },
+        {
+          "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+          "chunk_id": "gaming-402740-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-402740-001",
+            "gaming-408412-002",
+            "gaming-402992-001",
+            "gaming-396513-001",
+            "gaming-383462-003",
+            "gaming-378135-002",
+            "gaming-388087-006",
+            "gaming-352572-001",
+            "gaming-402919-004",
+            "gaming-410374-002"
+          ]
+        },
+        {
+          "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+          "chunk_id": "gaming-385674-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-385674-001",
+            "gaming-387804-001",
+            "gaming-402563-002",
+            "gaming-402542-002",
+            "gaming-402563-003",
+            "gaming-402564-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-402542-001",
+            "gaming-353135-004"
+          ]
+        },
+        {
+          "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+          "chunk_id": "gaming-363924-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-363924-001",
+            "gaming-404315-001",
+            "gaming-412955-001",
+            "gaming-371654-001",
+            "gaming-392333-001",
+            "gaming-396877-001",
+            "gaming-360129-001",
+            "gaming-404292-002",
+            "gaming-404292-001",
+            "gaming-348072-001"
+          ]
+        },
+        {
+          "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+          "chunk_id": "gaming-389980-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-389980-001",
+            "gaming-387728-002",
+            "gaming-376805-002",
+            "gaming-356813-002",
+            "gaming-348736-001",
+            "gaming-365481-001",
+            "gaming-379288-001",
+            "gaming-405989-001",
+            "gaming-354733-001",
+            "gaming-405989-002"
+          ]
+        },
+        {
+          "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+          "chunk_id": "gaming-375623-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-354883-005",
+            "gaming-362343-003",
+            "gaming-362785-002",
+            "gaming-395300-003",
+            "gaming-379277-002",
+            "gaming-390159-002",
+            "gaming-362343-002",
+            "gaming-407983-004"
+          ]
+        },
+        {
+          "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+          "chunk_id": "gaming-403049-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-403049-001",
+            "gaming-402795-001",
+            "gaming-402758-001",
+            "gaming-379783-001",
+            "gaming-345751-003",
+            "gaming-361332-001",
+            "gaming-392165-003",
+            "gaming-345751-002",
+            "gaming-379783-002",
+            "gaming-357691-001"
+          ]
+        },
+        {
+          "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+          "chunk_id": "gaming-387374-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-387374-001",
+            "gaming-361834-001",
+            "gaming-353658-002",
+            "gaming-363643-001",
+            "gaming-352249-001",
+            "gaming-361576-001",
+            "gaming-398993-001",
+            "gaming-359627-001",
+            "gaming-411076-001",
+            "gaming-383072-001"
+          ]
+        },
+        {
+          "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+          "chunk_id": "gaming-367596-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-367596-001",
+            "gaming-409542-001",
+            "gaming-377264-001",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-365873-001",
+            "gaming-376256-001",
+            "gaming-361516-005",
+            "gaming-390159-001",
+            "gaming-362076-001"
+          ]
+        },
+        {
+          "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+          "chunk_id": "gaming-401608-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-401608-001",
+            "gaming-383128-002",
+            "gaming-383128-005",
+            "gaming-383128-001",
+            "gaming-383128-006",
+            "gaming-383128-004",
+            "gaming-384194-001",
+            "gaming-383128-003",
+            "gaming-401891-001",
+            "gaming-352712-001"
+          ]
+        },
+        {
+          "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+          "chunk_id": "gaming-409542-001",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-409542-001",
+            "gaming-358025-002",
+            "gaming-360844-001",
+            "gaming-376256-002",
+            "gaming-370967-001",
+            "gaming-376256-001",
+            "gaming-367596-001",
+            "gaming-377264-001",
+            "gaming-363628-001",
+            "gaming-377924-001"
+          ]
+        },
+        {
+          "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+          "chunk_id": "gaming-356751-002",
+          "rank_in_top10": 5,
+          "top10": [
+            "gaming-402822-001",
+            "gaming-376240-003",
+            "gaming-368773-003",
+            "gaming-359316-001",
+            "gaming-356751-002",
+            "gaming-365780-002",
+            "gaming-387551-002",
+            "gaming-387551-003",
+            "gaming-377006-001",
+            "gaming-396008-001"
+          ]
+        },
+        {
+          "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+          "chunk_id": "gaming-377152-002",
+          "rank_in_top10": 1,
+          "top10": [
+            "gaming-377152-002",
+            "gaming-377152-001",
+            "gaming-363528-004",
+            "gaming-376960-001",
+            "gaming-404315-001",
+            "gaming-383128-005",
+            "gaming-383128-006",
+            "gaming-390402-002",
+            "gaming-409814-001",
+            "gaming-371842-009"
+          ]
+        }
+      ]
+    }
+  ]
+}
