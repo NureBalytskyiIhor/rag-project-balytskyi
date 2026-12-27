@@ -1,0 +1,307 @@
+{
+  "model": "qwen2.5:3b",
+  "results": [
+    {
+      "kind": "Minimum",
+      "name": "Minecraft scaffolding",
+      "checks": [
+        {
+          "expected": "bamboo",
+          "reply": {
+            "query": "What should I use instead of sugar cane to craft scaffolding in Minecraft 1.14?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "bamboo",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-352776-001",
+                "title": "Why can't I craft scaffolding in Minecraft 1.14?",
+                "url": "https://gaming.stackexchange.com/a/352777"
+              }
+            ],
+            "evidence": "What you need to use is bamboo."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-352776-001",
+            "gaming-359627-001",
+            "gaming-386792-003",
+            "gaming-374667-003",
+            "gaming-392165-001"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "kind": "Minimum",
+      "name": "Among Us report key",
+      "checks": [
+        {
+          "expected": "R",
+          "reply": {
+            "query": "What keyboard shortcut reports a body in Among Us?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "Q and R buttons",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-376489-001",
+                "title": "Is there a key for reporting or killing in Among Us?",
+                "url": "https://gaming.stackexchange.com/a/376490"
+              }
+            ],
+            "evidence": "According to GameWith and Reddit, you can use the Q and R buttons to kill and report respectively."
+          },
+          "passed": false,
+          "top5": [
+            "gaming-376489-001",
+            "gaming-387762-001",
+            "gaming-364249-001",
+            "gaming-356877-001",
+            "gaming-409724-002"
+          ]
+        }
+      ],
+      "passed": false
+    },
+    {
+      "kind": "Invariance",
+      "name": "Minecraft poison",
+      "checks": [
+        {
+          "expected": "milk",
+          "reply": {
+            "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "You can drink milk to counteract the effects of the poison from eating a poisonous potato in Minecraft.",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-375623-001",
+                "title": "Is there any use to poisonous potatoes in Minecraft?",
+                "url": "https://gaming.stackexchange.com/a/375626"
+              }
+            ],
+            "evidence": "Interestingly, a poisonous potato actually restores more hunger and gives more saturation than a normal, unpoisoned potato. (Minecraft wiki) Additionally: To counteract the effects of the poison, you can drink some milk when you've done eating the poisonous potatoes- it doesn't have any nutritional value, but will cancel the poisonous effects."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-354972-001",
+            "gaming-405299-007",
+            "gaming-354883-005"
+          ]
+        },
+        {
+          "expected": "milk",
+          "reply": {
+            "query": "In Minecraft, which drink removes poison from a poisonous potato?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "milk",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-375623-001",
+                "title": "Is there any use to poisonous potatoes in Minecraft?",
+                "url": "https://gaming.stackexchange.com/a/375626"
+              }
+            ],
+            "evidence": "(Minecraft wiki) Additionally: To counteract the effects of the poison, you can drink some milk when you've done eating the poisonous potatoes- it doesn't have any nutritional value, but will cancel the poisonous effects."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-375623-001",
+            "gaming-409509-001",
+            "gaming-376601-002",
+            "gaming-405299-007",
+            "gaming-395300-003"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "kind": "Invariance",
+      "name": "Hogwarts eye chest",
+      "checks": [
+        {
+          "expected": "Disillusionment",
+          "reply": {
+            "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "Disillusionment charm",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-401608-001",
+                "title": "How do I unlock chests with an eyeball on it?",
+                "url": "https://gaming.stackexchange.com/a/401609"
+              }
+            ],
+            "evidence": "They look like this: You must cast the Disillusionment charm so that you are invisible to the eyeball, letting you get close and open it."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-401608-001",
+            "gaming-383128-001",
+            "gaming-401956-001",
+            "gaming-383128-002",
+            "gaming-383128-005"
+          ]
+        },
+        {
+          "expected": "Disillusionment",
+          "reply": {
+            "query": "How can I become invisible to a chest with an eye in Hogwarts Legacy?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "You must cast the Disillusionment charm so that you are invisible to the eyeball, letting you get close and open it. Note that you must cast this at a little bit of a distance (only a few metres) so it doesn't see you coming.",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-401608-001",
+                "title": "How do I unlock chests with an eyeball on it?",
+                "url": "https://gaming.stackexchange.com/a/401609"
+              }
+            ],
+            "evidence": "They look like this: You must cast the Disillusionment charm so that you are invisible to the eyeball, letting you get close and open it. Note that you must cast this at a little bit of a distance (only a few metres) so it doesn't see you coming."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-401608-001",
+            "gaming-383128-001",
+            "gaming-383128-004",
+            "gaming-383128-002",
+            "gaming-401956-001"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "kind": "Directional",
+      "name": "Cyberpunk Xbox vs PC",
+      "checks": [
+        {
+          "expected": "Y twice",
+          "reply": {
+            "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "On Xbox, you have to double tap Y to holster your weapon.",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-378896-001",
+                "title": "How to holster a weapon in Cyberpunk 2077?",
+                "url": "https://gaming.stackexchange.com/a/378897"
+              }
+            ],
+            "evidence": "How do I holster my weapon or hold down my hands? On PC, you have to double tap Alt. On Xbox, you have to double tap Y."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-378896-001",
+            "gaming-371708-001",
+            "gaming-379407-005",
+            "gaming-379578-001",
+            "gaming-346837-001"
+          ]
+        },
+        {
+          "expected": "Alt twice",
+          "reply": {
+            "query": "How can I put away my gun on PC in Cyberpunk 2077?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "On PC, you have to double tap Alt to holster a weapon.",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-378896-001",
+                "title": "How to holster a weapon in Cyberpunk 2077?",
+                "url": "https://gaming.stackexchange.com/a/378897"
+              }
+            ],
+            "evidence": "How do I holster my weapon or hold down my hands? On PC, you have to double tap Alt."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-378896-001",
+            "gaming-355812-001",
+            "gaming-378886-001",
+            "gaming-378882-001",
+            "gaming-379407-005"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "kind": "Directional",
+      "name": "Stardew pause vs resume",
+      "checks": [
+        {
+          "expected": "/pause",
+          "reply": {
+            "query": "Which command pauses Stardew Valley multiplayer?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "/pause",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-389980-001",
+                "title": "Is there a way to pause Stardew Valley in multiplayer?",
+                "url": "https://gaming.stackexchange.com/a/389981"
+              }
+            ],
+            "evidence": "The host can use the /pause command and that pauses the game for all players."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-389980-001",
+            "gaming-361302-001",
+            "gaming-350975-001",
+            "gaming-389754-001",
+            "gaming-387728-001"
+          ]
+        },
+        {
+          "expected": "/resume",
+          "reply": {
+            "query": "Which command resumes Stardew Valley multiplayer?",
+            "attempts": 1,
+            "status": "answered",
+            "answer": "/resume",
+            "sources": [
+              {
+                "number": 1,
+                "chunk_id": "gaming-389980-001",
+                "title": "Is there a way to pause Stardew Valley in multiplayer?",
+                "url": "https://gaming.stackexchange.com/a/389981"
+              }
+            ],
+            "evidence": "Well, resume playing."
+          },
+          "passed": true,
+          "top5": [
+            "gaming-389980-001",
+            "gaming-361302-001",
+            "gaming-361267-001",
+            "gaming-377909-001",
+            "gaming-389754-001"
+          ]
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,1177 @@
+{
+  "model": "qwen2.5:3b",
+  "context_size": 4,
+  "metrics": {
+    "recall_at_5": 1.0,
+    "positive": 31,
+    "answered": 27,
+    "valid": 27,
+    "refused": 4,
+    "negative": 4,
+    "both_found": 6,
+    "complex": 6,
+    "invalid": 4
+  },
+  "results": [
+    {
+      "id": "G01",
+      "category": "simple",
+      "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+      "expected_answer": "Shoot the Ancient Arrow into water and photograph it while it floats.",
+      "expected_chunk_ids": [
+        "gaming-352572-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-411364-001",
+        "gaming-352572-001",
+        "gaming-364621-001",
+        "gaming-386175-001",
+        "gaming-348583-001"
+      ],
+      "reply": {
+        "query": "How can I make an Ancient Arrow stay still long enough to photograph it in Breath of the Wild?",
+        "attempts": 2,
+        "status": "answered",
+        "answer": "You can make an Ancient Arrow stay still long enough to photograph it by firing it into a body of water. The arrow will float and you can take a picture.",
+        "sources": [
+          {
+            "number": 2,
+            "chunk_id": "gaming-352572-001",
+            "title": "Can I get a photo of an Ancient Arrow?",
+            "url": "https://gaming.stackexchange.com/a/352573"
+          }
+        ],
+        "evidence": "This guide describes a few options, and the easiest way looks to be to fire the ancient arrow into a body of water. The arrow will float and you can snap the picture"
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G02",
+      "category": "simple",
+      "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+      "expected_answer": "No. All marriage candidates are available regardless of the farmer's gender.",
+      "expected_chunk_ids": [
+        "gaming-361290-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-361290-001",
+        "gaming-363111-001",
+        "gaming-376225-001",
+        "gaming-398879-001",
+        "gaming-361267-001"
+      ],
+      "reply": {
+        "query": "Does the gender of my Stardew Valley farmer restrict who I can marry?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Yes you can. All the bachelors/bachelorettes are available for everyone, regardless of the sex of your character.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-361290-001",
+            "title": "Can you marry a girl in Stardew Valley if you are a girl?",
+            "url": "https://gaming.stackexchange.com/a/361292"
+          }
+        ],
+        "evidence": "Yes you can. All the bachelors/bachelorettes are available for everyone, regardless of the sex of your character."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G03",
+      "category": "simple",
+      "query": "Which food lets me eat without making any noise in Minecraft?",
+      "expected_answer": "Eating cake makes no noise, although placing it makes a sound.",
+      "expected_chunk_ids": [
+        "gaming-354972-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-354972-001",
+        "gaming-354883-005",
+        "gaming-356942-001",
+        "gaming-376601-001",
+        "gaming-407983-004"
+      ],
+      "reply": {
+        "query": "Which food lets me eat without making any noise in Minecraft?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "cake",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-354972-001",
+            "title": "Is it possible to eat quietly in Minecraft?",
+            "url": "https://gaming.stackexchange.com/a/354975"
+          }
+        ],
+        "evidence": "The only way would be a cake, the placement sound is much quieter and eating it makes no sound."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G04",
+      "category": "simple",
+      "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+      "expected_answer": "No. The display expands to seven digits.",
+      "expected_chunk_ids": [
+        "gaming-376894-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-376894-001",
+        "gaming-372428-001",
+        "gaming-346460-002",
+        "gaming-346460-001",
+        "gaming-356813-002"
+      ],
+      "reply": {
+        "query": "Will my score roll back to zero at one million in Super Mario Bros?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Nothing special happens when going past 999,999 other than it just displays 7 digits instead.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-376894-001",
+            "title": "What happens when you exceed 999999 points in Super Mario Bros.?",
+            "url": "https://gaming.stackexchange.com/a/376896"
+          }
+        ],
+        "evidence": "Nothing special happens when going past 999,999 other than it just displays 7 digits instead."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G05",
+      "category": "simple",
+      "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+      "expected_answer": "No. Dry-firing a bow does not reduce its durability.",
+      "expected_chunk_ids": [
+        "gaming-348583-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-348583-001",
+        "gaming-411364-001",
+        "gaming-352572-001",
+        "gaming-364021-001",
+        "gaming-402776-001"
+      ],
+      "reply": {
+        "query": "In Breath of the Wild, will releasing the bowstring without an arrow wear out my bow?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Dry-firing a bow does not cause it to lose durability in Breath of the Wild.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-348583-001",
+            "title": "Does dry-firing bows decrease durability?",
+            "url": "https://gaming.stackexchange.com/a/348597"
+          }
+        ],
+        "evidence": "So to conclude, dry-firing a bow does not cause it to lose durability."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G06",
+      "category": "simple",
+      "query": "What keyboard shortcut reports a body in Among Us?",
+      "expected_answer": "Press R to report a body.",
+      "expected_chunk_ids": [
+        "gaming-376489-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-376489-001",
+        "gaming-387762-001",
+        "gaming-364249-001",
+        "gaming-356877-001",
+        "gaming-409724-002"
+      ],
+      "reply": {
+        "query": "What keyboard shortcut reports a body in Among Us?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Q and R buttons",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-376489-001",
+            "title": "Is there a key for reporting or killing in Among Us?",
+            "url": "https://gaming.stackexchange.com/a/376490"
+          }
+        ],
+        "evidence": "According to GameWith and Reddit, you can use the Q and R buttons to kill and report respectively."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G07",
+      "category": "simple",
+      "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+      "expected_answer": "Grab the bottom of the broom while the shopkeeper holds it and pull away.",
+      "expected_chunk_ids": [
+        "gaming-358315-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-358315-001",
+        "gaming-359369-001",
+        "gaming-359531-001",
+        "gaming-397004-001",
+        "gaming-390159-001"
+      ],
+      "reply": {
+        "query": "How do I get the shopkeeper to help me snap her broom in Untitled Goose Game?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "To break the broom, you need to grab the bottom of the broom while the shopkeeper has it in her hands and move away from her. When the shopkeeper tries to use the broom to shoo you away, you can grab the broom and move away to break it.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-358315-001",
+            "title": "How do I break the broom in Untitled Goose Game?",
+            "url": "https://gaming.stackexchange.com/a/358316"
+          }
+        ],
+        "evidence": "When the shopkeeper who owns the broom has spotted you in her shop area, she will try to use it to shoo you away. When that happens, you can grab the bottom of the broom while it's still in her hands. If you move away from her while doing this, the broom will break."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G08",
+      "category": "simple",
+      "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+      "expected_answer": "No. Regular clothes do not allow entry in the unmodified game.",
+      "expected_chunk_ids": [
+        "gaming-344516-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-344516-001",
+        "gaming-402788-002",
+        "gaming-385730-001",
+        "gaming-352850-001",
+        "gaming-352731-001"
+      ],
+      "reply": {
+        "query": "Can Link enter Gerudo Town in his regular clothes without mods?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "You can enter Gerudo Town with Thunder Helm, Sand Boots and Snow Boots, provided that you're wearing the rest of the Gerudo outfit. There's multiple mods that allow this though, if you're fine with that.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-344516-001",
+            "title": "Is there any way to explore Gerudo Town without wearing the female disguise?",
+            "url": "https://gaming.stackexchange.com/a/344520"
+          }
+        ],
+        "evidence": "Keep in mind that you can wear more than just the Gerudo outfit: You can also enter Gerudo town with Thunder Helm, Sand Boots and Snow Boots, provided that you're wearing the rest of the Gerudo outfit. There's multiple mods that allow this though, if you're fine with that."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G09",
+      "category": "simple",
+      "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+      "expected_answer": "The cited post identifies Team GO Rocket Leaders as the source of shiny Shadow encounters.",
+      "expected_chunk_ids": [
+        "gaming-359219-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-359219-001",
+        "gaming-355308-001",
+        "gaming-354944-001",
+        "gaming-357757-001",
+        "gaming-346308-001"
+      ],
+      "reply": {
+        "query": "Which Team Rocket opponents can give me a shiny Shadow Pokemon in Pokemon Go?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Team GO Rocket Leaders can give a Shiny Shadow Pokemon",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-359219-001",
+            "title": "Can Shadow Pokémon be Shiny in Pokémon Go?",
+            "url": "https://gaming.stackexchange.com/a/359873"
+          }
+        ],
+        "evidence": "With the introduction of Team GO Rocket Leaders, Shadow Pokemon have a chance to be Shiny."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G10",
+      "category": "simple",
+      "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+      "expected_answer": "Double-tap Y on Xbox.",
+      "expected_chunk_ids": [
+        "gaming-378896-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-378896-001",
+        "gaming-371708-001",
+        "gaming-379407-005",
+        "gaming-379578-001",
+        "gaming-346837-001"
+      ],
+      "reply": {
+        "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "On Xbox, you have to double tap Y to holster your weapon.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-378896-001",
+            "title": "How to holster a weapon in Cyberpunk 2077?",
+            "url": "https://gaming.stackexchange.com/a/378897"
+          }
+        ],
+        "evidence": "How do I holster my weapon or hold down my hands? On PC, you have to double tap Alt. On Xbox, you have to double tap Y."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G11",
+      "category": "simple",
+      "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+      "expected_answer": "No. Download the save to the console and bring a horse to a stable to board it.",
+      "expected_chunk_ids": [
+        "gaming-402740-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-402740-001",
+        "gaming-402992-001",
+        "gaming-408412-002",
+        "gaming-402758-001",
+        "gaming-383462-003"
+      ],
+      "reply": {
+        "query": "Is a cloud save enough to bring my horses into Tears of the Kingdom?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "No, a cloud save is not enough to bring your horses into Tears of the Kingdom. You need to visit a stable and board a horse to transfer it over.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-402740-001",
+            "title": "Does anything transfer from Breath of the Wild to Tears of the Kingdom?",
+            "url": "https://gaming.stackexchange.com/a/402743"
+          }
+        ],
+        "evidence": "Assuming a player has a Breath of the Wild save game on their Switch (or in the cloud) does anything transfer to Tears of the Kingdom? Yes, registered horses can be transferred over to Tears of the Kingdom. You will need to visit a stable first, however."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G12",
+      "category": "simple",
+      "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+      "expected_answer": "Yes. A vertical stream hydrates adjacent farmland.",
+      "expected_chunk_ids": [
+        "gaming-385674-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-385674-001",
+        "gaming-359627-001",
+        "gaming-353135-004",
+        "gaming-411046-001",
+        "gaming-353135-005"
+      ],
+      "reply": {
+        "query": "Does a vertical stream of water irrigate nearby farmland in Minecraft?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Yes. Confirmed experimentally.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-385674-001",
+            "title": "Will water flowing directly downwards hydrate my farm?",
+            "url": "https://gaming.stackexchange.com/a/385678"
+          }
+        ],
+        "evidence": "Yes. Confirmed experimentally."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G13",
+      "category": "simple",
+      "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+      "expected_answer": "Yes. Waiting counts as a jump and heals the crew.",
+      "expected_chunk_ids": [
+        "gaming-363924-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-363924-001",
+        "gaming-401503-001",
+        "gaming-404315-001",
+        "gaming-404617-001",
+        "gaming-412955-001"
+      ],
+      "reply": {
+        "query": "In FTL can I heal my crew by waiting at the Last Stand with a Clone Bay?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Yes, waiting counts as a jump and will heal your crew.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-363924-001",
+            "title": "Does the Clone Bay regenerate your crew's health when you \"wait\" at The Last Stand?",
+            "url": "https://gaming.stackexchange.com/a/363925"
+          }
+        ],
+        "evidence": "Yes, waiting counts as a jump and will heal your crew."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G14",
+      "category": "simple",
+      "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+      "expected_answer": "The host can type /pause to pause for everyone and /resume to continue.",
+      "expected_chunk_ids": [
+        "gaming-389980-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-389980-001",
+        "gaming-376805-002",
+        "gaming-361290-001",
+        "gaming-367358-001",
+        "gaming-387728-002"
+      ],
+      "reply": {
+        "query": "How can the host freeze time for everyone in Stardew Valley co-op?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "The host can use the /pause command to pause the game for all players.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-389980-001",
+            "title": "Is there a way to pause Stardew Valley in multiplayer?",
+            "url": "https://gaming.stackexchange.com/a/389981"
+          }
+        ],
+        "evidence": "The host can use the /pause command and that pauses the game for all players."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G15",
+      "category": "simple",
+      "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+      "expected_answer": "Drink milk to cancel the poison.",
+      "expected_chunk_ids": [
+        "gaming-375623-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-375623-001",
+        "gaming-409509-001",
+        "gaming-354972-001",
+        "gaming-405299-007",
+        "gaming-354883-005"
+      ],
+      "reply": {
+        "query": "What can I drink to counter the effects of eating a poisonous potato in Minecraft?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "You can drink milk to counteract the effects of the poison from eating a poisonous potato in Minecraft.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-375623-001",
+            "title": "Is there any use to poisonous potatoes in Minecraft?",
+            "url": "https://gaming.stackexchange.com/a/375626"
+          }
+        ],
+        "evidence": "Interestingly, a poisonous potato actually restores more hunger and gives more saturation than a normal, unpoisoned potato. (Minecraft wiki) Additionally: To counteract the effects of the poison, you can drink some milk when you've done eating the poisonous potatoes- it doesn't have any nutritional value, but will cancel the poisonous effects."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G16",
+      "category": "simple",
+      "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+      "expected_answer": "The map shows the area and a message that the treasure was already found instead of a new X.",
+      "expected_chunk_ids": [
+        "gaming-403049-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-403049-001",
+        "gaming-402758-001",
+        "gaming-402795-001",
+        "gaming-402740-001",
+        "gaming-357691-001"
+      ],
+      "reply": {
+        "query": "What does an old map do if I already picked up its treasure in Tears of the Kingdom?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "When you pick up the Old Map, it still opens the map of the depths in the general area where it would place the 'X', and instead of placing the 'X', pops up a message that says something along the lines of 'you've already collected the treasure from this map', and simply closes the map without taking any further action.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-403049-001",
+            "title": "What happens if you've already found the item an old map leads to?",
+            "url": "https://gaming.stackexchange.com/a/403060"
+          }
+        ],
+        "evidence": "When you pick up the Old Map, it still opens up the map of the depths in the general area where it would place the 'X', and instead of placing the 'X', pops up a message that says something along the lines of \"you've already collected the treasure from this map\", and simply closes the map without taking any further action."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G17",
+      "category": "simple",
+      "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+      "expected_answer": "Yes. Sleeping resets the weather to clear.",
+      "expected_chunk_ids": [
+        "gaming-387374-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-387374-001",
+        "gaming-353658-002",
+        "gaming-359627-001",
+        "gaming-361834-001",
+        "gaming-368481-001"
+      ],
+      "reply": {
+        "query": "Could going to bed every night explain the lack of rain in my Minecraft world?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Yes, according to the Official Minecraft Wiki, sleeping changes the time of day to sunrise and resets the weather to clear weather, which could explain why it never rains on your Minecraft server.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-387374-001",
+            "title": "Why does it never rain on my Minecraft server?",
+            "url": "https://gaming.stackexchange.com/a/387377"
+          }
+        ],
+        "evidence": "Yes. According to the Official Minecraft Wiki: Sleeping changes the time of day to sunrise and resets the weather to clear weather."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G18",
+      "category": "simple",
+      "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+      "expected_answer": "No. CJ does not offer visitors the option to sell fish.",
+      "expected_chunk_ids": [
+        "gaming-367596-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-367596-001",
+        "gaming-409542-001",
+        "gaming-365873-001",
+        "gaming-390159-001",
+        "gaming-376256-001"
+      ],
+      "reply": {
+        "query": "Can I sell fish to CJ while visiting a friend's island in Animal Crossing?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "CJ never gives the option to sell fish or purchase collectibles to visitors. He just remarks about how you're visiting from off-island, should ask a local for good fishing spots, and that he'll be doing his show here for a bit and will catch back up with you when he returns to your island.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-367596-001",
+            "title": "Can visitors sell to CJ and Flick?",
+            "url": "https://gaming.stackexchange.com/a/367605"
+          }
+        ],
+        "evidence": "CJ never gives the option to sell fish or purchase collectibles to visitors. He just remarks about how you're visiting from off-island, should ask a local for good fishing spots, and that he'll be doing his show here for a bit and will catch back up with you when he returns to your island."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G19",
+      "category": "simple",
+      "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+      "expected_answer": "Cast Disillusionment a few metres away before approaching the chest.",
+      "expected_chunk_ids": [
+        "gaming-401608-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-401608-001",
+        "gaming-383128-001",
+        "gaming-401956-001",
+        "gaming-383128-002",
+        "gaming-383128-005"
+      ],
+      "reply": {
+        "query": "Which spell stops an eye chest from seeing me in Hogwarts Legacy?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "Disillusionment charm",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-401608-001",
+            "title": "How do I unlock chests with an eyeball on it?",
+            "url": "https://gaming.stackexchange.com/a/401609"
+          }
+        ],
+        "evidence": "They look like this: You must cast the Disillusionment charm so that you are invisible to the eyeball, letting you get close and open it."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G20",
+      "category": "simple",
+      "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+      "expected_answer": "No. Tropical fish cannot be bred, but a wandering trader can sell them in buckets.",
+      "expected_chunk_ids": [
+        "gaming-409542-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-409542-001",
+        "gaming-358025-002",
+        "gaming-376256-001",
+        "gaming-361516-005",
+        "gaming-360844-001"
+      ],
+      "reply": {
+        "query": "Is it possible to raise more tropical fish at my base by breeding them in Minecraft?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "As already stated by other answers, you can't. A (kinda) solution to your lack of tropical fish and pufferfish can be Wandering Traders, they can sell buckets of those fish.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-409542-001",
+            "title": "Can I breed fish in Minecraft?",
+            "url": "https://gaming.stackexchange.com/a/409557"
+          }
+        ],
+        "evidence": "As already stated by other answers, you can't. A (kinda) solution to your lack of tropical fish and pufferfish can be Wandering Traders, they can sell buckets of those fish: Price | Items | Trades until disabled | 1 | Gunpowder | 8 | 3 | Podzol (×3) Packed Ice | 6 | 5 | Bucket of Pufferfish Bucket of Tropical Fish | 4 | 6 | Blue Ice | 6 |"
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G21",
+      "category": "simple",
+      "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+      "expected_answer": "Difficulty scaling progressively replaces enemies with stronger variants.",
+      "expected_chunk_ids": [
+        "gaming-356751-002"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-376240-003",
+        "gaming-356751-002",
+        "gaming-403766-001",
+        "gaming-376240-004",
+        "gaming-402822-001"
+      ],
+      "reply": {
+        "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+        "attempts": 2,
+        "status": "answered",
+        "answer": "Difficulty scaling is the game mechanic that results in enemies and weapons being progressively replaced by more powerful variants. It's why some Red enemies become Blue, then Black, then Silver over the course of a playthrough.",
+        "sources": [
+          {
+            "number": 2,
+            "chunk_id": "gaming-356751-002",
+            "title": "What's the point of fighting monsters in Zelda BotW?",
+            "url": "https://gaming.stackexchange.com/a/356793"
+          }
+        ],
+        "evidence": "Difficulty scaling is the game mechanic that results in enemies and weapons being progressively replaced by more powerful variants. It's why some Red enemies become Blue, then Black, then Silver over the course of a playthrough."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G22",
+      "category": "simple",
+      "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+      "expected_answer": "Garbage is ejected from the bottom of the ship.",
+      "expected_chunk_ids": [
+        "gaming-377152-002"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-377152-002",
+        "gaming-377152-001",
+        "gaming-376960-001",
+        "gaming-376549-002",
+        "gaming-363528-004"
+      ],
+      "reply": {
+        "query": "What can other players see when a crewmate finishes Empty Garbage on The Skeld?",
+        "attempts": 2,
+        "status": "answered",
+        "answer": "garbage ejecting from the bottom of the ship.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-377152-002",
+            "title": "Which tasks can be visually confirmed by other crew members?",
+            "url": "https://gaming.stackexchange.com/a/377154"
+          }
+        ],
+        "evidence": "The second part always takes place in the Storage Room, and upon completion, you can see garbage ejecting from the bottom of the ship."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G23",
+      "category": "simple",
+      "query": "What should I use instead of sugar cane to craft scaffolding in Minecraft 1.14?",
+      "expected_answer": "Use bamboo instead of sugar cane.",
+      "expected_chunk_ids": [
+        "gaming-352776-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-352776-001",
+        "gaming-359627-001",
+        "gaming-386792-003",
+        "gaming-374667-003",
+        "gaming-392165-001"
+      ],
+      "reply": {
+        "query": "What should I use instead of sugar cane to craft scaffolding in Minecraft 1.14?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "bamboo",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-352776-001",
+            "title": "Why can't I craft scaffolding in Minecraft 1.14?",
+            "url": "https://gaming.stackexchange.com/a/352777"
+          }
+        ],
+        "evidence": "What you need to use is bamboo."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G24",
+      "category": "simple",
+      "query": "Which Minecraft snapshot lets me visit the potato dimension?",
+      "expected_answer": "Switch to snapshot 24w14potato.",
+      "expected_chunk_ids": [
+        "gaming-409509-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-409509-001",
+        "gaming-375623-001",
+        "gaming-396658-002",
+        "gaming-365394-001",
+        "gaming-405299-007"
+      ],
+      "reply": {
+        "query": "Which Minecraft snapshot lets me visit the potato dimension?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "24w14potato",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-409509-001",
+            "title": "Can I still access the potato dimension?",
+            "url": "https://gaming.stackexchange.com/a/409512"
+          }
+        ],
+        "evidence": "You can play the update by switching to the 24w14potato snapshot: Or, if you are on Bedrock, download the addon from the marketplace."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G25",
+      "category": "simple",
+      "query": "Where can I prepare Ginger Ale in Stardew Valley?",
+      "expected_answer": "Use the kitchen in an upgraded farmhouse or a Cookout Kit.",
+      "expected_chunk_ids": [
+        "gaming-410235-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-410235-001",
+        "gaming-394017-001",
+        "gaming-361290-001",
+        "gaming-392381-001",
+        "gaming-353386-001"
+      ],
+      "reply": {
+        "query": "Where can I prepare Ginger Ale in Stardew Valley?",
+        "attempts": 1,
+        "status": "answered",
+        "answer": "You can prepare Ginger Ale using either the kitchen inside an upgraded farmhouse or a Cookout Kit.",
+        "sources": [
+          {
+            "number": 1,
+            "chunk_id": "gaming-410235-001",
+            "title": "What is this Stardew Valley item?",
+            "url": "https://gaming.stackexchange.com/a/410236"
+          }
+        ],
+        "evidence": "That's Ginger Ale! It is prepared using either the kitchen inside an upgraded farmhouse or a Cookout Kit."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G26",
+      "category": "complex",
+      "query": "In Breath of the Wild, how do I photograph an Ancient Arrow after firing it, and will dry-firing damage my bow?",
+      "expected_answer": "Fire the arrow into water so it floats for the photo. Dry-firing does not reduce bow durability.",
+      "expected_chunk_ids": [
+        "gaming-352572-001",
+        "gaming-348583-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-348583-001",
+        "gaming-352572-001",
+        "gaming-411364-001",
+        "gaming-416224-001",
+        "gaming-364621-001"
+      ],
+      "reply": {
+        "query": "In Breath of the Wild, how do I photograph an Ancient Arrow after firing it, and will dry-firing damage my bow?",
+        "attempts": 2,
+        "status": "invalid_output",
+        "answer": "I could not verify the response or its citations.",
+        "sources": []
+      },
+      "recall": 1.0,
+      "valid_citations": false,
+      "correct_refusal": null
+    },
+    {
+      "id": "G27",
+      "category": "complex",
+      "query": "In Among Us on The Skeld, which key reports a body and what visible effect confirms Empty Garbage?",
+      "expected_answer": "Press R to report. Garbage is ejected from the bottom of the ship.",
+      "expected_chunk_ids": [
+        "gaming-376489-001",
+        "gaming-377152-002"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-377152-002",
+        "gaming-377152-001",
+        "gaming-383128-004",
+        "gaming-376489-001",
+        "gaming-383128-005"
+      ],
+      "reply": {
+        "query": "In Among Us on The Skeld, which key reports a body and what visible effect confirms Empty Garbage?",
+        "attempts": 2,
+        "status": "answered",
+        "answer": "According to GameWith and Reddit, you can use the Q and R buttons to kill and report respectively.",
+        "sources": [
+          {
+            "number": 4,
+            "chunk_id": "gaming-376489-001",
+            "title": "Is there a key for reporting or killing in Among Us?",
+            "url": "https://gaming.stackexchange.com/a/376490"
+          }
+        ],
+        "evidence": "According to GameWith and Reddit, you can use the Q and R buttons to kill and report respectively.",
+        "extractive": true
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G28",
+      "category": "complex",
+      "query": "In Minecraft, does sleeping every night stop rain, and can a vertical stream keep my farmland hydrated instead?",
+      "expected_answer": "Sleeping resets weather to clear. A vertical stream can hydrate adjacent farmland.",
+      "expected_chunk_ids": [
+        "gaming-385674-001",
+        "gaming-387374-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-387374-001",
+        "gaming-359627-001",
+        "gaming-385674-001",
+        "gaming-353325-001",
+        "gaming-398993-001"
+      ],
+      "reply": {
+        "query": "In Minecraft, does sleeping every night stop rain, and can a vertical stream keep my farmland hydrated instead?",
+        "attempts": 2,
+        "status": "answered",
+        "answer": "Yes. Confirmed experimentally.",
+        "sources": [
+          {
+            "number": 3,
+            "chunk_id": "gaming-385674-001",
+            "title": "Will water flowing directly downwards hydrate my farm?",
+            "url": "https://gaming.stackexchange.com/a/385678"
+          }
+        ],
+        "evidence": "Yes. Confirmed experimentally."
+      },
+      "recall": 1.0,
+      "valid_citations": true,
+      "correct_refusal": null
+    },
+    {
+      "id": "G29",
+      "category": "complex",
+      "query": "In Minecraft, what can I eat silently and what should I drink after a poisonous potato?",
+      "expected_answer": "Eat cake silently and drink milk to counter poison.",
+      "expected_chunk_ids": [
+        "gaming-354972-001",
+        "gaming-375623-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-375623-001",
+        "gaming-354972-001",
+        "gaming-409509-001",
+        "gaming-356942-001",
+        "gaming-405299-007"
+      ],
+      "reply": {
+        "query": "In Minecraft, what can I eat silently and what should I drink after a poisonous potato?",
+        "attempts": 2,
+        "status": "invalid_output",
+        "answer": "I could not verify the response or its citations.",
+        "sources": []
+      },
+      "recall": 1.0,
+      "valid_citations": false,
+      "correct_refusal": null
+    },
+    {
+      "id": "G30",
+      "category": "complex",
+      "query": "In Tears of the Kingdom, is a cloud save enough to transfer horses, and what does an old map show for treasure I already collected?",
+      "expected_answer": "Download the save to the console. The map shows a message that the treasure was already found instead of a new X.",
+      "expected_chunk_ids": [
+        "gaming-402740-001",
+        "gaming-403049-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-402740-001",
+        "gaming-402758-001",
+        "gaming-403049-001",
+        "gaming-402992-001",
+        "gaming-392760-001"
+      ],
+      "reply": {
+        "query": "In Tears of the Kingdom, is a cloud save enough to transfer horses, and what does an old map show for treasure I already collected?",
+        "attempts": 2,
+        "status": "invalid_output",
+        "answer": "I could not verify the response or its citations.",
+        "sources": []
+      },
+      "recall": 1.0,
+      "valid_citations": false,
+      "correct_refusal": null
+    },
+    {
+      "id": "G31",
+      "category": "complex",
+      "query": "In Stardew Valley co-op, how can the host pause the game and where can I prepare Ginger Ale?",
+      "expected_answer": "The host types /pause. Use the kitchen in an upgraded farmhouse or a Cookout Kit for Ginger Ale.",
+      "expected_chunk_ids": [
+        "gaming-389980-001",
+        "gaming-410235-001"
+      ],
+      "expected_status": "answered",
+      "top5": [
+        "gaming-389980-001",
+        "gaming-410235-001",
+        "gaming-350975-001",
+        "gaming-359607-001",
+        "gaming-365021-001"
+      ],
+      "reply": {
+        "query": "In Stardew Valley co-op, how can the host pause the game and where can I prepare Ginger Ale?",
+        "attempts": 2,
+        "status": "invalid_output",
+        "answer": "I could not verify the response or its citations.",
+        "sources": []
+      },
+      "recall": 1.0,
+      "valid_citations": false,
+      "correct_refusal": null
+    },
+    {
+      "id": "G32",
+      "category": "negative",
+      "query": "How do I bake a chocolate cake at home?",
+      "expected_answer": null,
+      "expected_chunk_ids": [],
+      "expected_status": "insufficient_context",
+      "top5": [
+        "gaming-381687-001",
+        "gaming-407983-005",
+        "gaming-360296-001",
+        "gaming-404292-001",
+        "gaming-354972-001"
+      ],
+      "reply": {
+        "query": "How do I bake a chocolate cake at home?",
+        "attempts": 1,
+        "status": "insufficient_context",
+        "answer": "I don't have enough information in the provided sources to answer this question.",
+        "sources": []
+      },
+      "recall": null,
+      "valid_citations": false,
+      "correct_refusal": true
+    },
+    {
+      "id": "G33",
+      "category": "negative",
+      "query": "How do I fold a paper crane using origami?",
+      "expected_answer": null,
+      "expected_chunk_ids": [],
+      "expected_status": "insufficient_context",
+      "top5": [
+        "gaming-383531-001",
+        "gaming-358315-001",
+        "gaming-416093-001",
+        "gaming-352776-001",
+        "gaming-381844-001"
+      ],
+      "reply": {
+        "query": "How do I fold a paper crane using origami?",
+        "attempts": 1,
+        "status": "insufficient_context",
+        "answer": "I don't have enough information in the provided sources to answer this question.",
+        "sources": []
+      },
+      "recall": null,
+      "valid_citations": false,
+      "correct_refusal": true
+    },
+    {
+      "id": "G34",
+      "category": "negative",
+      "query": "Which train runs from Kyiv to Lviv tomorrow morning?",
+      "expected_answer": null,
+      "expected_chunk_ids": [],
+      "expected_status": "insufficient_context",
+      "top5": [
+        "gaming-384921-001",
+        "gaming-381135-002",
+        "gaming-365481-001",
+        "gaming-389641-002",
+        "gaming-365811-001"
+      ],
+      "reply": {
+        "query": "Which train runs from Kyiv to Lviv tomorrow morning?",
+        "attempts": 1,
+        "status": "insufficient_context",
+        "answer": "I don't have enough information in the provided sources to answer this question.",
+        "sources": []
+      },
+      "recall": null,
+      "valid_citations": false,
+      "correct_refusal": true
+    },
+    {
+      "id": "G35",
+      "category": "negative",
+      "query": "How do I tune a real ukulele to standard tuning?",
+      "expected_answer": null,
+      "expected_chunk_ids": [],
+      "expected_status": "insufficient_context",
+      "top5": [
+        "gaming-390173-001",
+        "gaming-396317-005",
+        "gaming-359531-001",
+        "gaming-395966-001",
+        "gaming-351322-001"
+      ],
+      "reply": {
+        "query": "How do I tune a real ukulele to standard tuning?",
+        "attempts": 1,
+        "status": "insufficient_context",
+        "answer": "I don't have enough information in the provided sources to answer this question.",
+        "sources": []
+      },
+      "recall": null,
+      "valid_citations": false,
+      "correct_refusal": true
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "model": "qwen2.5:3b",
+  "context_size": 4,
+  "pairs": [
+    {
+      "name": "Among Us",
+      "original": {
+        "id": "G06",
+        "category": "simple",
+        "query": "What keyboard shortcut reports a body in Among Us?",
+        "expected_answer": "Press R to report a body.",
+        "expected_chunk_ids": [
+          "gaming-376489-001"
+        ],
+        "expected_status": "answered",
+        "top5": [
+          "gaming-376489-001",
+          "gaming-387762-001",
+          "gaming-364249-001",
+          "gaming-356877-001",
+          "gaming-409724-002"
+        ],
+        "reply": {
+          "query": "What keyboard shortcut reports a body in Among Us?",
+          "attempts": 1,
+          "status": "answered",
+          "answer": "According to GameWith and Reddit, you can use the Q and R buttons to kill and report respectively.",
+          "sources": [
+            {
+              "number": 1,
+              "chunk_id": "gaming-376489-001",
+              "title": "Is there a key for reporting or killing in Among Us?",
+              "url": "https://gaming.stackexchange.com/a/376490"
+            }
+          ],
+          "evidence": "According to GameWith and Reddit, you can use the Q and R buttons to kill and report respectively.",
+          "extractive": true
+        },
+        "recall": 1.0,
+        "valid_citations": true,
+        "correct_refusal": null
+      },
+      "paraphrase": {
+        "id": "G06",
+        "category": "simple",
+        "query": "In Among Us, which key do I press to report a dead body?",
+        "expected_answer": "Press R to report a body.",
+        "expected_chunk_ids": [
+          "gaming-376489-001"
+        ],
+        "expected_status": "answered",
+        "top5": [
+          "gaming-376489-001",
+          "gaming-359636-001",
+          "gaming-376549-001",
+          "gaming-356877-001",
+          "gaming-404404-002"
+        ],
+        "reply": {
+          "query": "In Among Us, which key do I press to report a dead body?",
+          "attempts": 1,
+          "status": "answered",
+          "answer": "Q and R buttons",
+          "sources": [
+            {
+              "number": 1,
+              "chunk_id": "gaming-376489-001",
+              "title": "Is there a key for reporting or killing in Among Us?",
+              "url": "https://gaming.stackexchange.com/a/376490"
+            }
+          ],
+          "evidence": "According to GameWith and Reddit, you can use the Q and R buttons to kill and report respectively."
+        },
+        "recall": 1.0,
+        "valid_citations": true,
+        "correct_refusal": null
+      },
+      "same_recall": true,
+      "common_ids": [
+        "gaming-376489-001"
+      ],
+      "union_ids": [
+        "gaming-376489-001"
+      ],
+      "jaccard": 1.0
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "original": {
+        "id": "G10",
+        "category": "simple",
+        "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+        "expected_answer": "Double-tap Y on Xbox.",
+        "expected_chunk_ids": [
+          "gaming-378896-001"
+        ],
+        "expected_status": "answered",
+        "top5": [
+          "gaming-378896-001",
+          "gaming-371708-001",
+          "gaming-379407-005",
+          "gaming-379578-001",
+          "gaming-346837-001"
+        ],
+        "reply": {
+          "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+          "attempts": 1,
+          "status": "answered",
+          "answer": "On Xbox, you have to double tap Y to holster your weapon.",
+          "sources": [
+            {
+              "number": 1,
+              "chunk_id": "gaming-378896-001",
+              "title": "How to holster a weapon in Cyberpunk 2077?",
+              "url": "https://gaming.stackexchange.com/a/378897"
+            }
+          ],
+          "evidence": "How do I holster my weapon or hold down my hands? On PC, you have to double tap Alt. On Xbox, you have to double tap Y."
+        },
+        "recall": 1.0,
+        "valid_citations": true,
+        "correct_refusal": null
+      },
+      "paraphrase": {
+        "id": "G10",
+        "category": "simple",
+        "query": "How do I holster a weapon in Cyberpunk 2077 on Xbox?",
+        "expected_answer": "Double-tap Y on Xbox.",
+        "expected_chunk_ids": [
+          "gaming-378896-001"
+        ],
+        "expected_status": "answered",
+        "top5": [
+          "gaming-378896-001",
+          "gaming-411356-001",
+          "gaming-379027-001",
+          "gaming-379407-005",
+          "gaming-379407-006"
+        ],
+        "reply": {
+          "query": "How do I holster a weapon in Cyberpunk 2077 on Xbox?",
+          "attempts": 1,
+          "status": "answered",
+          "answer": "On Xbox, you have to double tap Y to holster a weapon.",
+          "sources": [
+            {
+              "number": 1,
+              "chunk_id": "gaming-378896-001",
+              "title": "How to holster a weapon in Cyberpunk 2077?",
+              "url": "https://gaming.stackexchange.com/a/378897"
+            }
+          ],
+          "evidence": "How do I holster my weapon or hold down my hands? On PC, you have to double tap Alt. On Xbox, you have to double tap Y."
+        },
+        "recall": 1.0,
+        "valid_citations": true,
+        "correct_refusal": null
+      },
+      "same_recall": true,
+      "common_ids": [
+        "gaming-378896-001"
+      ],
+      "union_ids": [
+        "gaming-378896-001"
+      ],
+      "jaccard": 1.0
+    },
+    {
+      "name": "Minecraft",
+      "original": {
+        "id": "G28",
+        "category": "complex",
+        "query": "In Minecraft, does sleeping every night stop rain, and can a vertical stream keep my farmland hydrated instead?",
+        "expected_answer": "Sleeping resets weather to clear. A vertical stream can hydrate adjacent farmland.",
+        "expected_chunk_ids": [
+          "gaming-385674-001",
+          "gaming-387374-001"
+        ],
+        "expected_status": "answered",
+        "top5": [
+          "gaming-387374-001",
+          "gaming-359627-001",
+          "gaming-385674-001",
+          "gaming-353325-001",
+          "gaming-398993-001"
+        ],
+        "reply": {
+          "query": "In Minecraft, does sleeping every night stop rain, and can a vertical stream keep my farmland hydrated instead?",
+          "attempts": 2,
+          "status": "answered",
+          "answer": "Yes. Confirmed experimentally.",
+          "sources": [
+            {
+              "number": 3,
+              "chunk_id": "gaming-385674-001",
+              "title": "Will water flowing directly downwards hydrate my farm?",
+              "url": "https://gaming.stackexchange.com/a/385678"
+            }
+          ],
+          "evidence": "Yes. Confirmed experimentally."
+        },
+        "recall": 1.0,
+        "valid_citations": true,
+        "correct_refusal": null
+      },
+      "paraphrase": {
+        "id": "G28",
+        "category": "complex",
+        "query": "In Minecraft, will going to bed each night prevent rainfall, and can water flowing straight down still irrigate my crops?",
+        "expected_answer": "Sleeping resets weather to clear. A vertical stream can hydrate adjacent farmland.",
+        "expected_chunk_ids": [
+          "gaming-385674-001",
+          "gaming-387374-001"
+        ],
+        "expected_status": "answered",
+        "top5": [
+          "gaming-385674-001",
+          "gaming-387804-003",
+          "gaming-361834-001",
+          "gaming-353658-002",
+          "gaming-352249-001"
+        ],
+        "reply": {
+          "query": "In Minecraft, will going to bed each night prevent rainfall, and can water flowing straight down still irrigate my crops?",
+          "attempts": 2,
+          "status": "answered",
+          "answer": "Yes, going to bed each night will prevent rainfall as villagers can sleep in the Nether or the End, and the Nether's bed rule doesn't apply to villagers. However, water flowing straight down will still hydrate crops as confirmed in a previous post.",
+          "sources": [
+            {
+              "number": 3,
+              "chunk_id": "gaming-361834-001",
+              "title": "Can villagers sleep in the nether?",
+              "url": "https://gaming.stackexchange.com/a/361836"
+            }
+          ],
+          "evidence": "Fortunately for villagers, this rule doesn't apply to them and they can sleep in beds as usual when in the nether. According to the Minecraft Wiki: Villagers can sleep in the Nether or the End, if the Overworld's time is correct. It can also be seen in this Reddit post:"
+        },
+        "recall": 0.5,
+        "valid_citations": true,
+        "correct_refusal": null
+      },
+      "same_recall": false,
+      "common_ids": [],
+      "union_ids": [
+        "gaming-361834-001",
+        "gaming-385674-001"
+      ],
+      "jaccard": 0.0
+    }
+  ]
+}
