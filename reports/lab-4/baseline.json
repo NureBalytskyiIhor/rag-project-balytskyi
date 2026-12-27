@@ -1,0 +1,664 @@
+{
+  "model": "qwen2.5:3b",
+  "context_size": 4,
+  "results": [
+    {
+      "query": "Why do red enemies turn into stronger blue and silver variants in Breath of the Wild?",
+      "attempts": 1,
+      "status": "answered",
+      "answer": "In Breath of the Wild, the difficulty scaling mechanic results in enemies and weapons being progressively replaced by more powerful variants. Red enemies become Blue, then Silver over the course of a playthrough.",
+      "sources": [
+        {
+          "number": 2,
+          "chunk_id": "gaming-356751-002",
+          "title": "What's the point of fighting monsters in Zelda BotW?",
+          "url": "https://gaming.stackexchange.com/a/356793"
+        }
+      ],
+      "retrieval": {
+        "dense": [
+          {
+            "chunk_id": "gaming-402822-001",
+            "score": 0.44426029920578003,
+            "title": "What does the blue numbers for my weapon strength indicate?"
+          },
+          {
+            "chunk_id": "gaming-376240-003",
+            "score": 0.43477654457092285,
+            "title": "What is the logic of the colour-mixing puzzle in The Whispered World?"
+          },
+          {
+            "chunk_id": "gaming-368773-003",
+            "score": 0.4315888285636902,
+            "title": "How do you get all the hybrid flowers?"
+          },
+          {
+            "chunk_id": "gaming-359316-001",
+            "score": 0.4098675847053528,
+            "title": "Can I go back and change my reward from the Color Dungeon?"
+          },
+          {
+            "chunk_id": "gaming-356751-002",
+            "score": 0.4077373743057251,
+            "title": "What's the point of fighting monsters in Zelda BotW?"
+          }
+        ],
+        "bm25": [
+          {
+            "chunk_id": "gaming-356751-002",
+            "score": 48.481618155680174,
+            "title": "What's the point of fighting monsters in Zelda BotW?"
+          },
+          {
+            "chunk_id": "gaming-402771-001",
+            "score": 29.879588587786014,
+            "title": "Why am I dealing so little damage to enemies?"
+          },
+          {
+            "chunk_id": "gaming-376240-003",
+            "score": 26.96561432875408,
+            "title": "What is the logic of the colour-mixing puzzle in The Whispered World?"
+          },
+          {
+            "chunk_id": "gaming-403766-001",
+            "score": 26.38628443435105,
+            "title": "Why is the Master Sword not stronger in TOTK compared to BOTW?"
+          },
+          {
+            "chunk_id": "gaming-376240-004",
+            "score": 26.34814739885281,
+            "title": "What is the logic of the colour-mixing puzzle in The Whispered World?"
+          }
+        ],
+        "hybrid": [
+          {
+            "chunk_id": "gaming-376240-003",
+            "score": 0.03200204813108039,
+            "title": "What is the logic of the colour-mixing puzzle in The Whispered World?"
+          },
+          {
+            "chunk_id": "gaming-356751-002",
+            "score": 0.03177805800756621,
+            "title": "What's the point of fighting monsters in Zelda BotW?"
+          },
+          {
+            "chunk_id": "gaming-403766-001",
+            "score": 0.029513888888888888,
+            "title": "Why is the Master Sword not stronger in TOTK compared to BOTW?"
+          },
+          {
+            "chunk_id": "gaming-376240-004",
+            "score": 0.02946912242686891,
+            "title": "What is the logic of the colour-mixing puzzle in The Whispered World?"
+          },
+          {
+            "chunk_id": "gaming-402822-001",
+            "score": 0.01639344262295082,
+            "title": "What does the blue numbers for my weapon strength indicate?"
+          }
+        ]
+      }
+    },
+    {
+      "query": "What are the keyboard shortcuts for killing and reporting in Among Us?",
+      "attempts": 1,
+      "status": "answered",
+      "answer": "In Among Us, you can use the Q and R buttons to kill and report respectively. If these buttons are not working, you might be focused on a particular task, in which case pressing Esc can help.",
+      "sources": [
+        {
+          "number": 3,
+          "chunk_id": "gaming-369449-002",
+          "title": "Why can I no longer break into doors in Deus Ex?",
+          "url": "https://gaming.stackexchange.com/a/369451"
+        }
+      ],
+      "retrieval": {
+        "dense": [
+          {
+            "chunk_id": "gaming-376489-001",
+            "score": 0.7557296752929688,
+            "title": "Is there a key for reporting or killing in Among Us?"
+          },
+          {
+            "chunk_id": "gaming-376549-003",
+            "score": 0.3880831003189087,
+            "title": "How can I play as The Impostor more effectively in Among Us?"
+          },
+          {
+            "chunk_id": "gaming-378886-001",
+            "score": 0.3634689450263977,
+            "title": "Are there any benefits for going after non-lethal takedowns in Cyberpunk?"
+          },
+          {
+            "chunk_id": "gaming-355855-002",
+            "score": 0.3509103059768677,
+            "title": "Would killing the holdout guard at casinos prevent them disarming me in the future?"
+          },
+          {
+            "chunk_id": "gaming-345800-002",
+            "score": 0.33743447065353394,
+            "title": "How can I avoid inviting a whole party of mercenaries when attacking a fort?"
+          }
+        ],
+        "bm25": [
+          {
+            "chunk_id": "gaming-376489-001",
+            "score": 37.14642514970954,
+            "title": "Is there a key for reporting or killing in Among Us?"
+          },
+          {
+            "chunk_id": "gaming-387551-001",
+            "score": 29.120323820058864,
+            "title": "What are the actual names associated with each of the colours in \"Among Us\"?"
+          },
+          {
+            "chunk_id": "gaming-411919-001",
+            "score": 23.62917840235252,
+            "title": "What games does Balatro reference in the custom face cards?"
+          },
+          {
+            "chunk_id": "gaming-376437-001",
+            "score": 23.32973385274577,
+            "title": "Was Half-Life controversial for casting the US military as the enemy?"
+          },
+          {
+            "chunk_id": "gaming-376549-003",
+            "score": 22.722763588069867,
+            "title": "How can I play as The Impostor more effectively in Among Us?"
+          }
+        ],
+        "hybrid": [
+          {
+            "chunk_id": "gaming-376489-001",
+            "score": 0.03278688524590164,
+            "title": "Is there a key for reporting or killing in Among Us?"
+          },
+          {
+            "chunk_id": "gaming-376549-003",
+            "score": 0.0315136476426799,
+            "title": "How can I play as The Impostor more effectively in Among Us?"
+          },
+          {
+            "chunk_id": "gaming-369449-002",
+            "score": 0.02631578947368421,
+            "title": "Why can I no longer break into doors in Deus Ex?"
+          },
+          {
+            "chunk_id": "gaming-387551-001",
+            "score": 0.016129032258064516,
+            "title": "What are the actual names associated with each of the colours in \"Among Us\"?"
+          },
+          {
+            "chunk_id": "gaming-378886-001",
+            "score": 0.015873015873015872,
+            "title": "Are there any benefits for going after non-lethal takedowns in Cyberpunk?"
+          }
+        ]
+      }
+    },
+    {
+      "query": "How do I open the chests with eyes in Hogwarts Legacy?",
+      "attempts": 1,
+      "status": "insufficient_context",
+      "answer": "I don't have enough information in the provided sources to answer this question.",
+      "sources": [],
+      "retrieval": {
+        "dense": [
+          {
+            "chunk_id": "gaming-401608-001",
+            "score": 0.704998254776001,
+            "title": "How do I unlock chests with an eyeball on it?"
+          },
+          {
+            "chunk_id": "gaming-402758-001",
+            "score": 0.4106980562210083,
+            "title": "Does every shrine in Tears of the Kingdom have a treasure chest?"
+          },
+          {
+            "chunk_id": "gaming-383128-005",
+            "score": 0.4097253084182739,
+            "title": "Is everyone in Bloodborne blind?"
+          },
+          {
+            "chunk_id": "gaming-404948-001",
+            "score": 0.40104424953460693,
+            "title": "Where is the Tutorial Chest?"
+          },
+          {
+            "chunk_id": "gaming-352850-001",
+            "score": 0.38549911975860596,
+            "title": "Is there any possible way to get these hearts as Adult Link?"
+          }
+        ],
+        "bm25": [
+          {
+            "chunk_id": "gaming-401956-001",
+            "score": 25.409232041122266,
+            "title": "Does Hogwarts Legacy have multiple endings?"
+          },
+          {
+            "chunk_id": "gaming-401608-001",
+            "score": 23.799375105922675,
+            "title": "How do I unlock chests with an eyeball on it?"
+          },
+          {
+            "chunk_id": "gaming-403631-001",
+            "score": 22.00352234791812,
+            "title": "Will the story be drastically different depending on the house I choose in Hogwarts Legacy?"
+          },
+          {
+            "chunk_id": "gaming-376774-001",
+            "score": 21.28112489665206,
+            "title": "How often do chests respawn?"
+          },
+          {
+            "chunk_id": "gaming-379277-002",
+            "score": 20.580459027796163,
+            "title": "What is inaccessible in a world without mobs?"
+          }
+        ],
+        "hybrid": [
+          {
+            "chunk_id": "gaming-401608-001",
+            "score": 0.03252247488101534,
+            "title": "How do I unlock chests with an eyeball on it?"
+          },
+          {
+            "chunk_id": "gaming-383128-005",
+            "score": 0.030798389007344232,
+            "title": "Is everyone in Bloodborne blind?"
+          },
+          {
+            "chunk_id": "gaming-402758-001",
+            "score": 0.02946236559139785,
+            "title": "Does every shrine in Tears of the Kingdom have a treasure chest?"
+          },
+          {
+            "chunk_id": "gaming-376774-001",
+            "score": 0.028782894736842105,
+            "title": "How often do chests respawn?"
+          },
+          {
+            "chunk_id": "gaming-383128-004",
+            "score": 0.02821939586645469,
+            "title": "Is everyone in Bloodborne blind?"
+          }
+        ]
+      }
+    },
+    {
+      "query": "How can I pause the game in Stardew Valley multiplayer?",
+      "attempts": 1,
+      "status": "answered",
+      "answer": "The host can use the /pause command to pause the game for all players during multiplayer sessions.",
+      "sources": [
+        {
+          "number": 1,
+          "chunk_id": "gaming-389980-001",
+          "title": "Is there a way to pause Stardew Valley in multiplayer?",
+          "url": "https://gaming.stackexchange.com/a/389981"
+        }
+      ],
+      "retrieval": {
+        "dense": [
+          {
+            "chunk_id": "gaming-389980-001",
+            "score": 0.8209265470504761,
+            "title": "Is there a way to pause Stardew Valley in multiplayer?"
+          },
+          {
+            "chunk_id": "gaming-350975-001",
+            "score": 0.5294795632362366,
+            "title": "How to start your Starcraft II games vs AI immediately?"
+          },
+          {
+            "chunk_id": "gaming-387728-001",
+            "score": 0.456775426864624,
+            "title": "How to end the game in 2-player Lemmings (Super Nintendo), with no \"Nuke\" option?"
+          },
+          {
+            "chunk_id": "gaming-347931-001",
+            "score": 0.43401551246643066,
+            "title": "Starcraft 2: can you permanently display the frames-per-second?"
+          },
+          {
+            "chunk_id": "gaming-387728-002",
+            "score": 0.41145217418670654,
+            "title": "How to end the game in 2-player Lemmings (Super Nintendo), with no \"Nuke\" option?"
+          }
+        ],
+        "bm25": [
+          {
+            "chunk_id": "gaming-389980-001",
+            "score": 41.792524657289064,
+            "title": "Is there a way to pause Stardew Valley in multiplayer?"
+          },
+          {
+            "chunk_id": "gaming-361267-001",
+            "score": 28.697786481799753,
+            "title": "Is it possible to duplicate an item in Stardew Valley?"
+          },
+          {
+            "chunk_id": "gaming-361290-001",
+            "score": 28.48754114309444,
+            "title": "Can you marry a girl in Stardew Valley if you are a girl?"
+          },
+          {
+            "chunk_id": "gaming-410235-001",
+            "score": 27.394049795885714,
+            "title": "What is this Stardew Valley item?"
+          },
+          {
+            "chunk_id": "gaming-389754-001",
+            "score": 27.217401984624964,
+            "title": "How do the Mariner and Luremaster professions work in Multiplayer?"
+          }
+        ],
+        "hybrid": [
+          {
+            "chunk_id": "gaming-389980-001",
+            "score": 0.03278688524590164,
+            "title": "Is there a way to pause Stardew Valley in multiplayer?"
+          },
+          {
+            "chunk_id": "gaming-361302-001",
+            "score": 0.03007688828584351,
+            "title": "Is there an ending to Stardew Valley?"
+          },
+          {
+            "chunk_id": "gaming-360983-001",
+            "score": 0.028006267136701922,
+            "title": "Is it possible to back out of a level without completing it?"
+          },
+          {
+            "chunk_id": "gaming-350975-001",
+            "score": 0.016129032258064516,
+            "title": "How to start your Starcraft II games vs AI immediately?"
+          },
+          {
+            "chunk_id": "gaming-361267-001",
+            "score": 0.016129032258064516,
+            "title": "Is it possible to duplicate an item in Stardew Valley?"
+          }
+        ]
+      }
+    },
+    {
+      "query": "How can I put away my gun on Xbox in Cyberpunk 2077?",
+      "attempts": 1,
+      "status": "answered",
+      "answer": "On Xbox, you can holster your weapon by double tapping the Y button.",
+      "sources": [
+        {
+          "number": 1,
+          "chunk_id": "gaming-378896-001",
+          "title": "How to holster a weapon in Cyberpunk 2077?",
+          "url": "https://gaming.stackexchange.com/a/378897"
+        }
+      ],
+      "retrieval": {
+        "dense": [
+          {
+            "chunk_id": "gaming-378896-001",
+            "score": 0.5789029002189636,
+            "title": "How to holster a weapon in Cyberpunk 2077?"
+          },
+          {
+            "chunk_id": "gaming-379407-005",
+            "score": 0.41467368602752686,
+            "title": "Which weapons can V display on their Apartment Stash Wall?"
+          },
+          {
+            "chunk_id": "gaming-346837-001",
+            "score": 0.38551396131515503,
+            "title": "How do I split ammo?"
+          },
+          {
+            "chunk_id": "gaming-402812-001",
+            "score": 0.3689647912979126,
+            "title": "Is there a way to de-fuse weapons?"
+          },
+          {
+            "chunk_id": "gaming-356877-001",
+            "score": 0.36760008335113525,
+            "title": "How can I throw a body?"
+          }
+        ],
+        "bm25": [
+          {
+            "chunk_id": "gaming-378896-001",
+            "score": 31.42282371635164,
+            "title": "How to holster a weapon in Cyberpunk 2077?"
+          },
+          {
+            "chunk_id": "gaming-379578-001",
+            "score": 23.48321875526723,
+            "title": "How does difficulty affect the game in Cyberpunk 2077?"
+          },
+          {
+            "chunk_id": "gaming-379027-001",
+            "score": 23.308305096562467,
+            "title": "What is the effect of using Electrical Boxes / Fuseboxes in Cyberpunk 2077?"
+          },
+          {
+            "chunk_id": "gaming-379288-001",
+            "score": 22.082956514847915,
+            "title": "Do I need to hurry in Cyberpunk 2077?"
+          },
+          {
+            "chunk_id": "gaming-379256-001",
+            "score": 21.852426159289077,
+            "title": "Can you reset perks and stats in Cyberpunk 2077?"
+          }
+        ],
+        "hybrid": [
+          {
+            "chunk_id": "gaming-378896-001",
+            "score": 0.03278688524590164,
+            "title": "How to holster a weapon in Cyberpunk 2077?"
+          },
+          {
+            "chunk_id": "gaming-371708-001",
+            "score": 0.025978407557354925,
+            "title": "How do I remove tutorial information in Sea of Thieves?"
+          },
+          {
+            "chunk_id": "gaming-379407-005",
+            "score": 0.016129032258064516,
+            "title": "Which weapons can V display on their Apartment Stash Wall?"
+          },
+          {
+            "chunk_id": "gaming-379578-001",
+            "score": 0.016129032258064516,
+            "title": "How does difficulty affect the game in Cyberpunk 2077?"
+          },
+          {
+            "chunk_id": "gaming-346837-001",
+            "score": 0.015873015873015872,
+            "title": "How do I split ammo?"
+          }
+        ]
+      }
+    },
+    {
+      "query": "Can I breed tropical fish in Minecraft?",
+      "attempts": 2,
+      "status": "insufficient_context",
+      "answer": "I don't have enough information in the provided sources to answer this question.",
+      "sources": [],
+      "retrieval": {
+        "dense": [
+          {
+            "chunk_id": "gaming-409542-001",
+            "score": 0.784348726272583,
+            "title": "Can I breed fish in Minecraft?"
+          },
+          {
+            "chunk_id": "gaming-376256-002",
+            "score": 0.4153866767883301,
+            "title": "How can I catch better fish in Hades?"
+          },
+          {
+            "chunk_id": "gaming-376256-001",
+            "score": 0.41447871923446655,
+            "title": "How can I catch better fish in Hades?"
+          },
+          {
+            "chunk_id": "gaming-360844-001",
+            "score": 0.40796327590942383,
+            "title": "What is the best fish for the pond?"
+          },
+          {
+            "chunk_id": "gaming-358025-002",
+            "score": 0.3957274556159973,
+            "title": "Which activities offer the most professor XP per activity point?"
+          }
+        ],
+        "bm25": [
+          {
+            "chunk_id": "gaming-409542-001",
+            "score": 41.884426608970415,
+            "title": "Can I breed fish in Minecraft?"
+          },
+          {
+            "chunk_id": "gaming-375623-001",
+            "score": 20.607296413743043,
+            "title": "Is there any use to poisonous potatoes in Minecraft?"
+          },
+          {
+            "chunk_id": "gaming-363111-001",
+            "score": 20.178607652290452,
+            "title": "How to breed with a female starter in Pokemon X?"
+          },
+          {
+            "chunk_id": "gaming-365780-001",
+            "score": 18.266994933584115,
+            "title": "How do you cross-breed flowers?"
+          },
+          {
+            "chunk_id": "gaming-376256-001",
+            "score": 16.69528315789521,
+            "title": "How can I catch better fish in Hades?"
+          }
+        ],
+        "hybrid": [
+          {
+            "chunk_id": "gaming-409542-001",
+            "score": 0.03278688524590164,
+            "title": "Can I breed fish in Minecraft?"
+          },
+          {
+            "chunk_id": "gaming-376256-001",
+            "score": 0.03125763125763126,
+            "title": "How can I catch better fish in Hades?"
+          },
+          {
+            "chunk_id": "gaming-360844-001",
+            "score": 0.03055037313432836,
+            "title": "What is the best fish for the pond?"
+          },
+          {
+            "chunk_id": "gaming-363111-001",
+            "score": 0.03036576949620428,
+            "title": "How to breed with a female starter in Pokemon X?"
+          },
+          {
+            "chunk_id": "gaming-361516-005",
+            "score": 0.03007688828584351,
+            "title": "What's the earliest you can complete the community center?"
+          }
+        ]
+      }
+    },
+    {
+      "query": "How do I bake a chocolate cake at home?",
+      "attempts": 1,
+      "status": "insufficient_context",
+      "answer": "I don't have enough information in the provided sources to answer this question.",
+      "sources": [],
+      "retrieval": {
+        "dense": [
+          {
+            "chunk_id": "gaming-407983-005",
+            "score": 0.2830768823623657,
+            "title": "How to obtain meat when you have no hunters in the colony?"
+          },
+          {
+            "chunk_id": "gaming-360296-001",
+            "score": 0.27105003595352173,
+            "title": "What are the good steps to cook a curry in the cooking mini game?"
+          },
+          {
+            "chunk_id": "gaming-367276-001",
+            "score": 0.259351909160614,
+            "title": "How many DIY recipes are there for \"Bunny Day\"?"
+          },
+          {
+            "chunk_id": "gaming-353386-002",
+            "score": 0.24093091487884521,
+            "title": "What's the difference between green and blue inns?"
+          },
+          {
+            "chunk_id": "gaming-377924-002",
+            "score": 0.2342340350151062,
+            "title": "Which dyes can be easily mass-produced in Minecraft?"
+          }
+        ],
+        "bm25": [
+          {
+            "chunk_id": "gaming-381687-001",
+            "score": 15.313909971890045,
+            "title": "Find home in hardcore Minecraft with reduced debug information?"
+          },
+          {
+            "chunk_id": "gaming-404292-001",
+            "score": 14.552974153547652,
+            "title": "How can I transfer my old ship inventory to a new ship inventory?"
+          },
+          {
+            "chunk_id": "gaming-354972-001",
+            "score": 13.488519919680243,
+            "title": "Is it possible to eat quietly in Minecraft?"
+          },
+          {
+            "chunk_id": "gaming-399291-001",
+            "score": 12.91681808391973,
+            "title": "How do \"proxy\" buildings even make sense in RTS games such as SC2 and AoE2?"
+          },
+          {
+            "chunk_id": "gaming-411076-001",
+            "score": 12.158147719366115,
+            "title": "How do I know if I'm allowed to sleep in a bed in KCD2?"
+          }
+        ],
+        "hybrid": [
+          {
+            "chunk_id": "gaming-381687-001",
+            "score": 0.01639344262295082,
+            "title": "Find home in hardcore Minecraft with reduced debug information?"
+          },
+          {
+            "chunk_id": "gaming-407983-005",
+            "score": 0.01639344262295082,
+            "title": "How to obtain meat when you have no hunters in the colony?"
+          },
+          {
+            "chunk_id": "gaming-360296-001",
+            "score": 0.016129032258064516,
+            "title": "What are the good steps to cook a curry in the cooking mini game?"
+          },
+          {
+            "chunk_id": "gaming-404292-001",
+            "score": 0.016129032258064516,
+            "title": "How can I transfer my old ship inventory to a new ship inventory?"
+          },
+          {
+            "chunk_id": "gaming-354972-001",
+            "score": 0.015873015873015872,
+            "title": "Is it possible to eat quietly in Minecraft?"
+          }
+        ]
+      }
+    }
+  ]
+}
